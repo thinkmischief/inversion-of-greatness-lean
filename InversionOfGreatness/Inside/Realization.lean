@@ -31,12 +31,6 @@ universe u v w x y
 variable {L : Language.{u, v}} {T : L.Theory} {φ : L.Sentence}
 variable {Evaluation : Type x} {Config : Type y}
 
-/-- Possible over the one range (§2.1.4): the claim holds at some real evaluation.
-The definition doesn't mention the evaluation it is assessed from, so possibility
-never varies with it (*Possibility and impossibility never vary*, §2.1.6). -/
-def PossiblyHolds (claim : Evaluation → Prop) : Prop :=
-  ∃ evaluation, claim evaluation
-
 /-- *Whatever realizes a structure carries its theorems* (§3.5):
 `M ⊨ Q ⟹ □∀x (Realizes(x, M) → Q(x))`. -/
 theorem realizationCarriesTheorems

@@ -217,6 +217,16 @@ Each instance adds only its per-branch premises.
 | `PossiblyHolds` | **Defined** | Real possibility over the one range: the claim holds at some real evaluation, assessed from any evaluation. It gives *Possibility and impossibility never vary* by definition. | [§2.1.4, Fixed Capacity, and §2.1.6][s5] |
 | `realizes`, `possible`, `actual` | **Defined** | Local hypotheses: which configurations realize the profile at which evaluations, and that a realization is possible or actual. The countermodel beside the theorems shows that necessary availability isn't actuality at every evaluation. | [§3.5, *Physics cannot vary apart from its invariants* and *Modal availability cannot be tuned*][realization] |
 
+## Small results of Chapters 2 and 3
+
+| Lean premise or definition | Status | What the proof uses | Manuscript source |
+| --- | --- | --- | --- |
+| `PossiblyHolds` | **Defined** | In `Basic`: real possibility over the one range, true at some real evaluation from any evaluation. Shared with `Inside/Realization`. | [§2.1.4 and §2.1.6][s5] |
+| `threeNecessary` | **Argued for** | □(T ∧ S ∧ Φ), line 11. *Necessity of Each Condition* projects it. | [§2.5, Time, space, and substance are necessary][necessity] |
+| `sufficient`, `result`, `noRealizationLacksResult` | **Defined** | P is metaphysically sufficient for Q when no possible realization of P lacks Q: ¬◇(P ∧ ¬Q). That is the book's definition, taken as the hypothesis. | [§2.9.4, Metaphysically sufficient conditions bind necessarily][whole] |
+| `binds`, `actual` | **Defined** | □(P → Q) and P at the actual evaluation. The countermodel beside the theorem shows that neither P nor Q is thereby necessary. | [§2.9.4, A realized metaphysically sufficient condition guarantees its result][whole] |
+| `Answer`, `Profile`, `HornOne`, `HornTwo`, `HornThree` | **Defined** | The three answers per condition and the three horns, exactly as the box states them. The theorem checks that all twenty-seven profiles land in exactly one horn. | [§3.6, Ground-Candidate Partition][convergence] |
+
 ## Appendix F: Exponential Crossing Ambiguity, the family count
 
 No philosophical premise. The module checks the combinatorics of the appendix’s finite model.
