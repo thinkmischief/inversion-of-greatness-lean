@@ -275,4 +275,39 @@ example :
 
 #print axioms evaluationInvarianceFromOneRange
 
+/-- *Possible change and the three conditions are one fact* (§2.6.6):
+□(◇C ↔ T ∧ S ∧ Φ). Line 10 gives one direction at every evaluation, and
+*Time, space, and substance make change possible* (§2.4.9) gives the other.
+The proof uses both directions at each evaluation, not the necessity of either
+side, so it doesn't rest on necessary co-extension, which §2.6.6 calls
+uninformative. -/
+theorem modalIdentity
+    (possibleAt : Evaluation → Content → Prop) (change : Content)
+    (temporality spatiality substantiality : Evaluation → Prop)
+    (constitutiveRequirement :
+      Necessary (fun evaluation => possibleAt evaluation change →
+        ThreeConditions temporality spatiality substantiality evaluation))
+    (structureSufficesForChange :
+      Necessary (fun evaluation =>
+        ThreeConditions temporality spatiality substantiality evaluation →
+          possibleAt evaluation change)) :
+    Necessary (fun evaluation => possibleAt evaluation change ↔
+      ThreeConditions temporality spatiality substantiality evaluation) :=
+  fun evaluation => ⟨constitutiveRequirement evaluation, structureSufficesForChange evaluation⟩
+
+-- Line 10 alone doesn't give the identity. Here change is never possible, so
+-- line 10 holds vacuously, while all three conditions hold: the biconditional
+-- fails, and the sufficiency premise is what closes it.
+example :
+    let possibleAt : Unit → Unit → Prop := fun _ _ => False
+    let holds : Unit → Prop := fun _ => True
+    Necessary (fun evaluation => possibleAt evaluation () →
+        ThreeConditions holds holds holds evaluation) ∧
+      ¬ Necessary (fun evaluation => possibleAt evaluation () ↔
+        ThreeConditions holds holds holds evaluation) := by
+  refine ⟨fun _ impossible => impossible.elim, fun identity => ?_⟩
+  exact (identity ()).2 ⟨trivial, trivial, trivial⟩
+
+#print axioms modalIdentity
+
 end InversionOfGreatness

@@ -20,7 +20,7 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *What tells things apart is structure* | 2.4 | `distinctWholesHavePositiveDifference` | Input |
 | *Moments differ only by what fills them* | 2.4 | `timeIsSuccessionOfDifferingStates` (off the main line) | Input |
 | *No condition can begin from its own absence* | 2.4 | ledger source for `hasPredecessor` | Input |
-| *Time, space, and substance make change possible* | 2.4 | `conditionsSufficeForPossibleChange` (off the main line) | Add, as half of the modal identity |
+| *Time, space, and substance make change possible* | 2.4 | `structureSufficesForChange`, used by `modalIdentity` | Input |
 | *Any plurality has real difference* | 2.4 | not in Lean | Add (small) |
 | *Permutation-Invariant Bearing* | 2.4 | not in Lean | Add if the box has a clean form |
 | *Asking for a Ground Already Uses Order, Difference, and Bearing* | 2.4 | not in Lean | Stays (performative) |
@@ -30,8 +30,8 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *Succession’s*, *Extension’s*, *Persistence’s Realizers* | 2.6 | `successionPivot`, `extensionPivot`, `persistencePivot` | Input |
 | *Each condition brings the other two* | 2.6 | `conditionsMutuallyImplicateInRealizers` | Proved from the three pivots |
 | *Nature is time, space, and substance* | 2.6 | `natureNamesJointComplex` (line 12) | Input (naming) |
-| *Possible change and the three conditions are one fact* | 2.6 | used by `necessaryConditionsAreNecessaryPossibility`; the biconditional itself isn’t stated | Add: □(◇C ↔ T ∧ S ∧ Φ) from line 10 and sufficiency |
-| *The three conditions cannot come apart* | 2.6 | realizer level only, via the pivots | Add at the modal level |
+| *Possible change and the three conditions are one fact* | 2.6 | `modalIdentity`, from line 10 and sufficiency; a countermodel shows line 10 alone falls short | Proved (2026-11-30) |
+| *The three conditions cannot come apart* | 2.6 | `conditionsMutuallyImplicateInRealizers`, at the realizer level the box states | Proved from the three pivots |
 | *To be in Nature is to be time, space, and substance at work* | 2.6 | `concreteNonAddition`, `Realization` in the capstone | Input |
 | *Constitutive Instantiation*, *State–Realizer Instantiation* | 2.6 | not in Lean | Add if the boxes have clean forms |
 | *The nature of anything within Nature is a feature of Nature* | 2.6 | not in Lean | Stays unless the box reduces to the fork |
@@ -79,7 +79,7 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 ## Recommended additions, in order
 
 1. **The universe cycles**: done 2026-11-30 (`theUniverseCycles`). One statement joins the proved chain into the book’s §4.6 conclusion, with each input a named hypothesis.
-2. **Modal identity**, □(◇C ↔ T ∧ S ∧ Φ), from line 10 and the sufficiency of structure (§2.4.9, already Argued for). This turns §2.6.6 into a theorem, with *The three conditions cannot come apart* at the modal level as a corollary.
+2. **Modal identity**: done 2026-11-30 (`modalIdentity`), □(◇C ↔ T ∧ S ∧ Φ) from line 10 and the sufficiency of structure (§2.4.9). *The three conditions cannot come apart* is stated at the realizer level in the book and was already proved.
 3. **Realization carries theorems** (§3.5) and its two siblings. These suit Lean best, and Lean readers will look for them.
 4. **Small corollaries in one batch:** never empty, Modal Constitution, Necessity of Each Condition, Modal Closure, sufficient conditions bind, any plurality has real difference, only time, space, and substance ground change, Ground-Candidate Partition, Articulation Closure, a quiddity is not a residue.
 
