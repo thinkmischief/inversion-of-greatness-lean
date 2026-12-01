@@ -11,8 +11,8 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *Every claim is possible or not* | 2.1 | `modalStatusExhaustive`; `modalStatusInvariant` needs no bivalence hypothesis | Proved |
 | *Necessity entails Possibility* | 2.1 | `necessaryIsPossible` | Proved |
 | *Possibility and impossibility never vary* | 2.1 | `modalStatusInvariant`, `possibilityInvariantOverOneRange` | Proved |
-| *Possibility and impossibility are never empty* | 2.1 | — | Add (small) |
-| *Modal Constitution* | 2.1 | — | Add (small; read the box first) |
+| *Possibility and impossibility are never empty* | 2.1 | not in Lean | Add (small) |
+| *Modal Constitution* | 2.1 | not in Lean | Add (small; read the box first) |
 | *Change is necessarily possible* | 2.3 | `changeNecessarilyPossible` (lines 8–9) | Proved |
 | *Change requires time, space, and substance* | 2.4 | `changeRequiresThreeConditionsFromReflection`, `movementRequiresThreeConditions` (line 10) | Proved from the limb criteria |
 | *What the bilateral line establishes* | 2.4 | `ReflectiveRoute.capacityProvidesCriteria` | Input |
@@ -21,11 +21,11 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *Moments differ only by what fills them* | 2.4 | `timeIsSuccessionOfDifferingStates` (off the main line) | Input |
 | *No condition can begin from its own absence* | 2.4 | ledger source for `hasPredecessor` | Input |
 | *Time, space, and substance make change possible* | 2.4 | `conditionsSufficeForPossibleChange` (off the main line) | Add, as half of the modal identity |
-| *Any plurality has real difference* | 2.4 | — | Add (small) |
-| *Permutation-Invariant Bearing* | 2.4 | — | Add if the box has a clean form |
-| *Asking for a Ground Already Uses Order, Difference, and Bearing* | 2.4 | — | Stays (performative) |
+| *Any plurality has real difference* | 2.4 | not in Lean | Add (small) |
+| *Permutation-Invariant Bearing* | 2.4 | not in Lean | Add if the box has a clean form |
+| *Asking for a Ground Already Uses Order, Difference, and Bearing* | 2.4 | not in Lean | Stays (performative) |
 | *Time, space, and substance are necessary* | 2.5 | `threeConditionsNecessary` (line 11), by either route | Proved |
-| *Necessity of Each Condition* | 2.5 | — | Add (projection of line 11) |
+| *Necessity of Each Condition* | 2.5 | not in Lean | Add (projection of line 11) |
 | *Formal descriptions depend on operative work* | 2.6 | `operativeWorkPrinciple` | Input |
 | *Succession’s*, *Extension’s*, *Persistence’s Realizers* | 2.6 | `successionPivot`, `extensionPivot`, `persistencePivot` | Input |
 | *Each condition brings the other two* | 2.6 | `conditionsMutuallyImplicateInRealizers` | Proved from the three pivots |
@@ -33,20 +33,20 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *Possible change and the three conditions are one fact* | 2.6 | used by `necessaryConditionsAreNecessaryPossibility`; the biconditional itself isn’t stated | Add: □(◇C ↔ T ∧ S ∧ Φ) from line 10 and sufficiency |
 | *The three conditions cannot come apart* | 2.6 | realizer level only, via the pivots | Add at the modal level |
 | *To be in Nature is to be time, space, and substance at work* | 2.6 | `concreteNonAddition`, `Realization` in the capstone | Input |
-| *Constitutive Instantiation*, *State–Realizer Instantiation* | 2.6 | — | Add if the boxes have clean forms |
-| *The nature of anything within Nature is a feature of Nature* | 2.6 | — | Stays unless the box reduces to the fork |
+| *Constitutive Instantiation*, *State–Realizer Instantiation* | 2.6 | not in Lean | Add if the boxes have clean forms |
+| *The nature of anything within Nature is a feature of Nature* | 2.6 | not in Lean | Stays unless the box reduces to the fork |
 | *Nothing never was and never could be* | 2.7 | `absoluteAbsenceImpossible` (the §3.2.6 reductio form) | Proved |
 | *Reality is Nature* | 2.8 | `realityIsNature` (line 13) | Proved from coverage |
 | *No Independent Abstract Realm* | 2.8 | `abstractaFork` | Input |
-| *A quiddity is not a residue* | 2.8 | — | Add: an instance of `maximalWholesWithNoSurplusAreOne`’s shape |
+| *A quiddity is not a residue* | 2.8 | not in Lean | Add: an instance of `maximalWholesWithNoSurplusAreOne`’s shape |
 | *Nature is necessary* | 2.9 | `natureIsNecessaryFromOneRange` (line 14) | Proved |
 | *Some change is necessary* | 2.9 | `someChangeNecessaryFromCapacity`, `someChangeNecessaryFromFrozenWorld` | Proved |
 | *No unconditioned ground* | 2.9 | `Outside/NoBeyond` instance | Proved |
 | *To exist is to occupy time, space, and substance* | 2.9 | `univocalExistence` | Input |
 | *Metaphysically sufficient conditions bind necessarily*; *A realized metaphysically sufficient condition guarantees its result* | 2.9 | nearest is `necessaryGroundGivesNecessaryResult` | Add, in the book’s form |
-| *Modal Closure* | 2.9 | — | Add (small) |
-| *Only time, space, and substance can ground change* | 2.9 | — | Add: the fork’s shape |
-| *Possibility precedes probability* | 2.9 | — | Stays (about probability) |
+| *Modal Closure* | 2.9 | not in Lean | Add (small) |
+| *Only time, space, and substance can ground change* | 2.9 | not in Lean | Add: the fork’s shape |
+| *Possibility precedes probability* | 2.9 | not in Lean | Stays (about probability) |
 
 ## Chapter 3
 
@@ -54,17 +54,17 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | --- | --- | --- | --- |
 | *Grounding requires differentiated terms*, *Transition Closure* | 3.1 | inputs to `Outside` instances | Input |
 | *Possible means there is a way* | 3.2 | `possibleMeansThereIsAWay` | Input |
-| *Denial is a change* | 3.3 | — | Stays (performative witness) |
-| *Articulation Closure* | 3.3 | — | Add, beside Transition Closure |
+| *Denial is a change* | 3.3 | not in Lean | Stays (performative witness) |
+| *Articulation Closure* | 3.3 | not in Lean | Add, beside Transition Closure |
 | *Real Transformation Closure* | 3.5 | input to `Outside/NoBeyond` | Input |
-| *Whatever realizes a structure carries its theorems*; *Physics cannot vary apart from its invariants*; *Modal availability cannot be tuned* | 3.5 | — | Add: these are claims about formal structures and their realizations, the kind Lean states most naturally |
-| *Ground-Candidate Partition* | 3.6 | — | Add: the three-way fork as a partition |
+| *Whatever realizes a structure carries its theorems*; *Physics cannot vary apart from its invariants*; *Modal availability cannot be tuned* | 3.5 | not in Lean | Add: these are claims about formal structures and their realizations, the kind Lean states most naturally |
+| *Ground-Candidate Partition* | 3.6 | not in Lean | Add: the three-way fork as a partition |
 
 ## Chapter 4
 
 | Result | § | Lean | Status |
 | --- | --- | --- | --- |
-| *Metaphysics–Physics Continuity* | 4.5 | — | Stays unless the box has a deductive form |
+| *Metaphysics–Physics Continuity* | 4.5 | not in Lean | Stays unless the box has a deductive form |
 | *Finite Reversible Phase Closure* | 4.6 | `finiteReversiblePhaseClosure` | Proved |
 | *Integrated Dominance Crossing* | 4.6 | `crossing_of_integrated_reduction`, `unique_crossing_of_integrated_reduction` | Proved |
 | *Bi-Infinite Autonomous Phase Recurrence* | 4.6 | `finitePhaseReturnFromInfinitePast` | Proved |
@@ -74,7 +74,7 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *The universe cycles*; *The Cycle* | 4.6 | the pieces above, not assembled | Add: one headline theorem joining the proved chain, each physical input a named hypothesis |
 | *Bounce Recurrence*, *Conditional Phase Recurrence*, *Past-Convergence Phase Closure*, *Relational Phase Closure*, *Repeated-Phase Propagation*, *Phase-Configuration Propagation*, *Phase Recurrence Without Token Recurrence*, *Finite-Past-Depth Recurrence* | 4.6 | mostly special cases of `PhaseClosure` | Add the ones the headline theorem uses; note the rest as covered |
 | *No Stable Zero-Extension*, *No Changeless Duration*, *Convergence-Realizer Profile*, *Bidirectional Modal Capacity*, *Dominance-Scale Bidirectional Capacity* | 4.6 | ledger rows | Stays (physics and modal capacity) |
-| *The Identity of the Totality* | 4.9 | — | Read the box first |
+| *The Identity of the Totality* | 4.9 | not in Lean | Read the box first |
 
 ## Recommended additions, in order
 
