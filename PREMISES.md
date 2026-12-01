@@ -207,6 +207,16 @@ Each instance adds only its per-branch premises.
 | `threeRoles`, `stateRealizerInstantiation`, `encodingIsProcessing`, `sustainingIsWork` | **Argued for** | A grounding mind has the experience as its state, encodes it, or keeps it in being; the Encoding Dilemma places T, S and Φ at the first two, and sustaining is concrete work. | [§9.5, Conditions on There Being a Mind][idealism] · [§2.6.7, The Encoding Dilemma][three] |
 | `producingDifferentiates`, `twoModes`, `transitionClosure` (substrate), `encodingDilemma` | **Argued for** | A substrate producing an alter differentiates it; producing is a happening (temporal by Transition Closure) or timeless constitution (T, S and Φ at the host by the Encoding Dilemma). | [§9.5, The substrate must differentiate too][idealism] · [§3.1.2][transition] |
 
+## Formal and physical realization (§3.5)
+
+| Lean premise or definition | Status | What the proof uses | Manuscript source |
+| --- | --- | --- | --- |
+| `T`, `φ`, `entails` | **Defined** | The mathematical profile M is a first-order theory `T`, and a formally valid consequence Q is a sentence `φ` with `T ⊨ᵇ φ`, Mathlib's semantic consequence. That `φ` follows from `T` is a burden for mathematical proof, as §3.5 states. | [§3.5, Whatever realizes a structure carries its theorems][realization] |
+| `Carrier` | **Defined** | The elements or positions of a real configuration, with the `L`-structure they bear; nonempty. | [§3.5, the definition of Realizes][realization] |
+| `realizingIsModeling` | **Argued for** | A configuration realizes M only if its structure is a model of `T`: to realize a profile is to instantiate its elements or positions and preserve the conditions that define it. The book's routes: the Bilateral Frame (§2.1.2), *The nature of anything within Nature is a feature of Nature* (§2.6.12), and *Metaphysically sufficient conditions bind necessarily* (§2.9.4). Given it, the transfer is Mathlib's `ModelsBoundedFormula.realize_sentence`. | [§3.5][realization] · [§2.6.12][three] · [§2.9.4][whole] |
+| `PossiblyHolds` | **Defined** | Real possibility over the one range: the claim holds at some real evaluation, assessed from any evaluation. It gives *Possibility and impossibility never vary* by definition. | [§2.1.4, Fixed Capacity, and §2.1.6][s5] |
+| `realizes`, `possible`, `actual` | **Defined** | Local hypotheses: which configurations realize the profile at which evaluations, and that a realization is possible or actual. The countermodel beside the theorems shows that necessary availability isn't actuality at every evaluation. | [§3.5, *Physics cannot vary apart from its invariants* and *Modal availability cannot be tuned*][realization] |
+
 ## Appendix F: Exponential Crossing Ambiguity, the family count
 
 No philosophical premise. The module checks the combinatorics of the appendix’s finite model.

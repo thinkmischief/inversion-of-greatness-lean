@@ -57,7 +57,7 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *Denial is a change* | 3.3 | not in Lean | Stays (performative witness) |
 | *Articulation Closure* | 3.3 | not in Lean | Add, beside Transition Closure |
 | *Real Transformation Closure* | 3.5 | input to `Outside/NoBeyond` | Input |
-| *Whatever realizes a structure carries its theorems*; *Physics cannot vary apart from its invariants*; *Modal availability cannot be tuned* | 3.5 | not in Lean | Add: these are claims about formal structures and their realizations, the kind Lean states most naturally |
+| *Whatever realizes a structure carries its theorems*; *Physics cannot vary apart from its invariants*; *Modal availability cannot be tuned* | 3.5 | `realizationCarriesTheorems`, `actualRealizationCarriesTheorems`, `physicsCannotVaryApartFromInvariants`, `modalAvailabilityCannotBeTuned` (`Inside/Realization`), with M ⊨ Q as Mathlib's semantic consequence | Proved (2026-11-30) |
 | *Ground-Candidate Partition* | 3.6 | not in Lean | Add: the three-way fork as a partition |
 
 ## Chapter 4
@@ -80,7 +80,7 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 
 1. **The universe cycles**: done 2026-11-30 (`theUniverseCycles`). One statement joins the proved chain into the book’s §4.6 conclusion, with each input a named hypothesis.
 2. **Modal identity**: done 2026-11-30 (`modalIdentity`), □(◇C ↔ T ∧ S ∧ Φ) from line 10 and the sufficiency of structure (§2.4.9). *The three conditions cannot come apart* is stated at the realizer level in the book and was already proved.
-3. **Realization carries theorems** (§3.5) and its two siblings. These suit Lean best, and Lean readers will look for them.
+3. **Realization carries theorems**: done 2026-11-30 (`Inside/Realization`). The three §3.5 theorems, with the formal consequence stated in Mathlib's model theory and the input that realizing a profile is modeling it.
 4. **Small corollaries in one batch:** never empty, Modal Constitution, Necessity of Each Condition, Modal Closure, sufficient conditions bind, any plurality has real difference, only time, space, and substance ground change, Ground-Candidate Partition, Articulation Closure, a quiddity is not a residue.
 
 Chapters 5–6 and 12, and §10.1.9, rest on judgment and stay in the manuscript, as OUTSIDE-MAP records for the outside half.
