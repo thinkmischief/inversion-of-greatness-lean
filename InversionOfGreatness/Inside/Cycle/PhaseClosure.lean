@@ -334,6 +334,80 @@ theorem periodicDominanceOrderFromEarlierTurnaround
     (contractionDominanceFromEarlierTurnaround next earlierExpansion expansionDominant
       contractionDominant sameTurnaroundConditions earlierTurnaround)
 
+/-- No Past-Eternal Phase, as in `pastChainFromPredecessors`, with occupancy kept
+at every step: an unlimited chain of occupied phases, each one the predecessor of
+the one after it, ends at the present. -/
+theorem occupiedPastChain (next : Phase → Phase) (occupied : Phase → Prop)
+    (hasPredecessor : ∀ phase, occupied phase →
+      ∃ earlier, occupied earlier ∧ next earlier = phase)
+    (present : Phase) (presentOccupied : occupied present) :
+    ∃ past : Nat → Phase, past 0 = present ∧ (∀ n, occupied (past n)) ∧
+      ∀ n, next (past (n + 1)) = past n := by
+  let step : {p // occupied p} → {p // occupied p} := fun p =>
+    ⟨Classical.choose (hasPredecessor p.1 p.2),
+      (Classical.choose_spec (hasPredecessor p.1 p.2)).1⟩
+  let chain : Nat → {p // occupied p} := fun n =>
+    Nat.rec (motive := fun _ => {p // occupied p}) ⟨present, presentOccupied⟩
+      (fun _ p => step p) n
+  refine ⟨fun n => (chain n).1, rfl, fun n => (chain n).2, fun n => ?_⟩
+  exact (Classical.choose_spec (hasPredecessor (chain n).1 (chain n).2)).2
+
+/-- *The universe cycles* (§4.6.5), on the earlier-turnaround route, joined into one
+statement. Inputs, each argued for in the book (see PREMISES.md): `threeTypes`,
+every phase type is contraction dominance, the bounce, or expansion dominance
+(*Total Phase Quotient*); `sameTurnaroundConditions` and `earlierTurnaround`, the
+earlier expansion has the present expansion's type and turned into contraction
+(*One Bound, One Type*; *The present expansion ends as earlier ones did*); the two
+restoration edges (§4.6, where compression ends); `hasPredecessor` (*No Past-Eternal
+Phase*); and `presentOccupied`, the present phase is actual.
+
+Conclusions: the cycle never began (an unlimited chain of occupied phases leads to
+the present); it never ends (from the present, the bounce returns after any number
+of steps); and the order bounce, expansion, contraction repeats without end. -/
+theorem theUniverseCycles
+    (next : Phase → Phase) (occupied : Phase → Prop)
+    (contractionDominant bounceBoundary expansionDominant earlierExpansion : Phase)
+    (threeTypes : ∀ phase, phase = contractionDominant ∨ phase = bounceBoundary ∨
+      phase = expansionDominant)
+    (sameTurnaroundConditions : earlierExpansion = expansionDominant)
+    (earlierTurnaround : next earlierExpansion = contractionDominant)
+    (contractionDominanceToBounce : next contractionDominant = bounceBoundary)
+    (bounceToExpansionDominance : next bounceBoundary = expansionDominant)
+    (hasPredecessor : ∀ phase, occupied phase →
+      ∃ earlier, occupied earlier ∧ next earlier = phase)
+    (present : Phase) (presentOccupied : occupied present) :
+    (∃ past : Nat → Phase, past 0 = present ∧ (∀ n, occupied (past n)) ∧
+      ∀ n, next (past (n + 1)) = past n) ∧
+    (∀ steps, ∃ later, steps ≤ later ∧ phaseAfter next present later = bounceBoundary) ∧
+    (∀ rounds, phaseAfter next bounceBoundary (3 * rounds) = bounceBoundary ∧
+      phaseAfter next bounceBoundary (3 * rounds + 1) = expansionDominant ∧
+      phaseAfter next bounceBoundary (3 * rounds + 2) = contractionDominant) := by
+  have expansionTurns : next expansionDominant = contractionDominant :=
+    contractionDominanceFromEarlierTurnaround next earlierExpansion expansionDominant
+      contractionDominant sameTurnaroundConditions earlierTurnaround
+  have order := periodicDominanceOrderFromEarlierTurnaround next earlierExpansion
+    expansionDominant contractionDominant bounceBoundary sameTurnaroundConditions
+    earlierTurnaround contractionDominanceToBounce bounceToExpansionDominance
+  have reachesBounce : ∃ lead, phaseAfter next present lead = bounceBoundary := by
+    rcases threeTypes present with isContraction | isBounce | isExpansion
+    · refine ⟨1, ?_⟩
+      rw [isContraction]
+      exact contractionDominanceToBounce
+    · exact ⟨0, isBounce⟩
+    · refine ⟨2, ?_⟩
+      rw [isExpansion]
+      show next (next expansionDominant) = bounceBoundary
+      rw [expansionTurns, contractionDominanceToBounce]
+  refine ⟨occupiedPastChain next occupied hasPredecessor present presentOccupied, ?_, order⟩
+  intro steps
+  obtain ⟨lead, atBounce⟩ := reachesBounce
+  refine ⟨lead + 3 * steps, by omega, ?_⟩
+  rw [phaseAfterAdd, atBounce]
+  exact (order steps).1
+
+#print axioms occupiedPastChain
+#print axioms theUniverseCycles
+
 #print axioms finitePhaseReturnFromInfinitePast
 #print axioms pastChainFromPredecessors
 #print axioms finitePhaseReturnFromPredecessors

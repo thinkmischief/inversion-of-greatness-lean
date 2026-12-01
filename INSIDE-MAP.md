@@ -71,14 +71,14 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *No First Cycle* | 4.6 | `pastChainFromPredecessors`, `finitePhaseReturnFromPredecessors` | Proved, from `hasPredecessor` |
 | *The present expansion ends as earlier ones did* | 4.6 | `contractionDominanceFromEarlierTurnaround`, `periodicDominanceOrderFromEarlierTurnaround` | Proved |
 | *One Bound, One Type* | 4.6 | `cover`, `sameTurnaroundConditions` | Input |
-| *The universe cycles*; *The Cycle* | 4.6 | the pieces above, not assembled | Add: one headline theorem joining the proved chain, each physical input a named hypothesis |
+| *The universe cycles*; *The Cycle* | 4.6 | `theUniverseCycles`, on the earlier-turnaround route | Proved (2026-11-30): never began, never ends, the order repeats |
 | *Bounce Recurrence*, *Conditional Phase Recurrence*, *Past-Convergence Phase Closure*, *Relational Phase Closure*, *Repeated-Phase Propagation*, *Phase-Configuration Propagation*, *Phase Recurrence Without Token Recurrence*, *Finite-Past-Depth Recurrence* | 4.6 | mostly special cases of `PhaseClosure` | Add the ones the headline theorem uses; note the rest as covered |
 | *No Stable Zero-Extension*, *No Changeless Duration*, *Convergence-Realizer Profile*, *Bidirectional Modal Capacity*, *Dominance-Scale Bidirectional Capacity* | 4.6 | ledger rows | Stays (physics and modal capacity) |
 | *The Identity of the Totality* | 4.9 | not in Lean | Read the box first |
 
 ## Recommended additions, in order
 
-1. **The universe cycles**, one headline theorem. The chain is already proved in pieces (`PhaseClosure`, `DominanceCrossing`, `Bridge`); this joins them into the book’s §4.6 conclusion in one statement, with each physical input named.
+1. **The universe cycles**: done 2026-11-30 (`theUniverseCycles`). One statement joins the proved chain into the book’s §4.6 conclusion, with each input a named hypothesis.
 2. **Modal identity**, □(◇C ↔ T ∧ S ∧ Φ), from line 10 and the sufficiency of structure (§2.4.9, already Argued for). This turns §2.6.6 into a theorem, with *The three conditions cannot come apart* at the modal level as a corollary.
 3. **Realization carries theorems** (§3.5) and its two siblings. These suit Lean best, and Lean readers will look for them.
 4. **Small corollaries in one batch:** never empty, Modal Constitution, Necessity of Each Condition, Modal Closure, sufficient conditions bind, any plurality has real difference, only time, space, and substance ground change, Ground-Candidate Partition, Articulation Closure, a quiddity is not a residue.

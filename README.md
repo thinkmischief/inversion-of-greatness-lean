@@ -16,7 +16,7 @@ The book closes Nature off from the inside (Chapters 1–4) and closes it agains
 | `Inside/Identity` | Appendix B line 13, §2.8.3. Line 12’s naming equality is a stated input. | Done |
 | `Inside/WholeLine` | Appendix B line 14 | Done |
 | `Inside/NullState` | §3.2.6, No-World Reductio | Done |
-| `Inside/Cycle/PhaseClosure` | §4.6.5, Finite Reversible Phase Closure | Done |
+| `Inside/Cycle/PhaseClosure` | §4.6.5, Finite Reversible Phase Closure, and the headline *The universe cycles* (`theUniverseCycles`) | Done |
 | `Inside/Cycle/DominanceCrossing` | §4.6.5, Integrated Dominance Crossing | Done |
 | `Inside/Cycle/Bridge` | §4.6.5: the crossing gives the expansion → contraction edge of the phase order | Done |
 | `Outside/Modal` | Chapters 7, 8 and 10: S5 transfer and parity, no rescue without symmetry, Non-Propagation, invariance, restriction | Done |
