@@ -1,3 +1,5 @@
+import Mathlib.Data.Fintype.Card
+
 /-!
 # Finite Reversible Phase Closure
 
@@ -404,6 +406,46 @@ theorem theUniverseCycles
   refine ⟨lead + 3 * steps, by omega, ?_⟩
   rw [phaseAfterAdd, atBounce]
   exact (order steps).1
+
+/-- *Repeated-Phase Propagation* (§4.6.5): under one successor function, once a
+phase-type repeats, everything after it repeats with the same period. -/
+theorem repeatedPhasePropagation (next : Phase → Phase) (start : Phase) (first second : Nat)
+    (same : phaseAfter next start first = phaseAfter next start second) :
+    ∀ steps, phaseAfter next start (first + steps) = phaseAfter next start (second + steps) := by
+  intro steps
+  rw [phaseAfterAdd, phaseAfterAdd, same]
+
+/-- *Finite-Past-Depth Recurrence* (§4.6.5): with finitely many phase-types, a history
+that has run at least as many transitions as there are types puts its present phase
+on a periodic orbit. A first phase is compatible with this, so long as the history
+has already run deep enough. -/
+theorem finitePastDepthRecurrence [Fintype Phase] (next : Phase → Phase) (start : Phase)
+    (depth : Nat) (deepEnough : Fintype.card Phase ≤ depth) :
+    ∃ period, 0 < period ∧
+      phaseAfter next start (depth + period) = phaseAfter next start depth := by
+  have moreStepsThanTypes : Fintype.card Phase < Fintype.card (Fin (depth + 1)) := by
+    rw [Fintype.card_fin]
+    omega
+  obtain ⟨one, other, distinct, same⟩ := Fintype.exists_ne_map_eq_of_card_lt
+    (fun step : Fin (depth + 1) => phaseAfter next start step.val) moreStepsThanTypes
+  have oneBound := one.isLt
+  have otherBound := other.isLt
+  have fromRepeat : ∀ first second : Nat, first < second → second ≤ depth →
+      phaseAfter next start first = phaseAfter next start second →
+      ∃ period, 0 < period ∧
+        phaseAfter next start (depth + period) = phaseAfter next start depth := by
+    intro first second earlier withinDepth repeats
+    refine ⟨second - first, by omega, ?_⟩
+    have propagated := repeatedPhasePropagation next start first second repeats (depth - first)
+    rw [show first + (depth - first) = depth by omega,
+      show second + (depth - first) = depth + (second - first) by omega] at propagated
+    exact propagated.symm
+  rcases Nat.lt_or_gt_of_ne (fun equal => distinct (Fin.ext equal)) with earlier | later
+  · exact fromRepeat one.val other.val earlier (by omega) same
+  · exact fromRepeat other.val one.val later (by omega) same.symm
+
+#print axioms repeatedPhasePropagation
+#print axioms finitePastDepthRecurrence
 
 #print axioms occupiedPastChain
 #print axioms theUniverseCycles

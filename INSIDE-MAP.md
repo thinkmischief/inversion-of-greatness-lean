@@ -22,7 +22,7 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *No condition can begin from its own absence* | 2.4 | ledger source for `hasPredecessor` | Input |
 | *Time, space, and substance make change possible* | 2.4 | `structureSufficesForChange`, used by `modalIdentity` | Input |
 | *Any plurality has real difference* | 2.4 | in Lean it would be bare `x ≠ y` | Stays (a point about brute nonidentity) |
-| *Permutation-Invariant Bearing* | 2.4 | not in Lean | Add if the box has a clean form |
+| *Permutation-Invariant Bearing* | 2.4 | the bearer stays an abstract predicate (`crossIntervalPersistence`), so the proof is neutral among realizers as the box says | Reflected; nothing further to prove |
 | *Asking for a Ground Already Uses Order, Difference, and Bearing* | 2.4 | not in Lean | Stays (performative) |
 | *Time, space, and substance are necessary* | 2.5 | `threeConditionsNecessary` (line 11), by either route | Proved |
 | *Necessity of Each Condition* | 2.5 | `necessityOfEachCondition` | Proved |
@@ -33,7 +33,8 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *Possible change and the three conditions are one fact* | 2.6 | `modalIdentity`, from line 10 and sufficiency; a countermodel shows line 10 alone falls short | Proved (2026-11-30) |
 | *The three conditions cannot come apart* | 2.6 | `conditionsMutuallyImplicateInRealizers`, at the realizer level the box states | Proved from the three pivots |
 | *To be in Nature is to be time, space, and substance at work* | 2.6 | `concreteNonAddition`, `Realization` in the capstone | Input |
-| *Constitutive Instantiation*, *State–Realizer Instantiation* | 2.6 | not in Lean | Add if the boxes have clean forms |
+| *Constitutive Instantiation* | 2.6 | `conditionsMutuallyImplicateInRealizers`, applied to an experiencing as the realizer | Proved in substance |
+| *State–Realizer Instantiation* | 2.6 | Lean indexes features by their bearer, so a feature of g’s state is g’s by definition | Stays (definitional) |
 | *The nature of anything within Nature is a feature of Nature* | 2.6 | not in Lean | Stays unless the box reduces to the fork |
 | *Nothing never was and never could be* | 2.7 | `absoluteAbsenceImpossible` (the §3.2.6 reductio form) | Proved |
 | *Reality is Nature* | 2.8 | `realityIsNature` (line 13) | Proved from coverage |
@@ -72,7 +73,11 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *The present expansion ends as earlier ones did* | 4.6 | `contractionDominanceFromEarlierTurnaround`, `periodicDominanceOrderFromEarlierTurnaround` | Proved |
 | *One Bound, One Type* | 4.6 | `cover`, `sameTurnaroundConditions` | Input |
 | *The universe cycles*; *The Cycle* | 4.6 | `theUniverseCycles`, on the earlier-turnaround route | Proved (2026-11-30): never began, never ends, the order repeats |
-| *Bounce Recurrence*, *Conditional Phase Recurrence*, *Past-Convergence Phase Closure*, *Relational Phase Closure*, *Repeated-Phase Propagation*, *Phase-Configuration Propagation*, *Phase Recurrence Without Token Recurrence*, *Finite-Past-Depth Recurrence* | 4.6 | mostly special cases of `PhaseClosure` | Add the ones the headline theorem uses; note the rest as covered |
+| *Bounce Recurrence*; *Relational Phase Closure* | 4.6 | `theUniverseCycles`, `periodicDominanceOrder`, `occupiedPastChain` | Proved in substance |
+| *Conditional Phase Recurrence*; *Phase-Configuration Propagation* | 4.6 | instances of `sufficientConditionsBindNecessarily` and `realizedSufficientConditionGuaranteesResult` | Proved in substance |
+| *Repeated-Phase Propagation* | 4.6 | `repeatedPhasePropagation` | Proved (2026-11-30) |
+| *Finite-Past-Depth Recurrence* | 4.6 | `finitePastDepthRecurrence`, by Mathlib’s pigeonhole | Proved (2026-11-30) |
+| *Past-Convergence Phase Closure*; *Phase Recurrence Without Token Recurrence* | 4.6 | ledger rows (gradients, Endless Productive Continuation) | Stays (physics premises) |
 | *No Stable Zero-Extension*, *No Changeless Duration*, *Convergence-Realizer Profile*, *Bidirectional Modal Capacity*, *Dominance-Scale Bidirectional Capacity* | 4.6 | ledger rows | Stays (physics and modal capacity) |
 | *The Identity of the Totality* | 4.9 | not in Lean | Read the box first |
 
