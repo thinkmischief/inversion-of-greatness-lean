@@ -6,6 +6,7 @@ import InversionOfGreatness.Inside.NullState
 import InversionOfGreatness.Inside.Realization
 import InversionOfGreatness.Inside.Corollaries
 import InversionOfGreatness.Inside.Cycle.PhaseClosure
+import InversionOfGreatness.Inside.Cycle.CycleModal
 import InversionOfGreatness.Inside.Cycle.DominanceCrossing
 import InversionOfGreatness.Inside.Cycle.Bridge
 import InversionOfGreatness.Outside.Modal

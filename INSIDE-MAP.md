@@ -72,7 +72,7 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *No First Cycle* | 4.6 | `pastChainFromPredecessors`, `finitePhaseReturnFromPredecessors` | Proved, from `hasPredecessor` |
 | *The present expansion ends as earlier ones did* | 4.6 | `contractionDominanceFromEarlierTurnaround`, `periodicDominanceOrderFromEarlierTurnaround` | Proved |
 | *One Bound, One Type* | 4.6 | `cover`, `sameTurnaroundConditions` | Input |
-| *The universe cycles*; *The Cycle* | 4.6 | `theUniverseCycles`, on the earlier-turnaround route | Proved (2026-11-30): never began, never ends, the order repeats |
+| *The universe cycles*; *The Cycle* | 4.6 | `theUniverseCycles`, on the earlier-turnaround route; `theCycleIsNecessarilyPossible` | Proved (2026-11-30): never began, never ends, the order repeats; (2026-12-01) actual and necessarily possible, with `necessaryPossibilityIsNotNecessity` showing □◇ doesn’t give □ |
 | *Bounce Recurrence*; *Relational Phase Closure* | 4.6 | `theUniverseCycles`, `periodicDominanceOrder`, `occupiedPastChain` | Proved in substance |
 | *Conditional Phase Recurrence*; *Phase-Configuration Propagation* | 4.6 | instances of `sufficientConditionsBindNecessarily` and `realizedSufficientConditionGuaranteesResult` | Proved in substance |
 | *Repeated-Phase Propagation* | 4.6 | `repeatedPhasePropagation` | Proved (2026-11-30) |

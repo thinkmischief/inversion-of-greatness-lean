@@ -19,6 +19,7 @@ The book closes Nature off from the inside (Chapters 1–4) and closes it agains
 | `Inside/Realization` | §3.5: *Whatever realizes a structure carries its theorems*, *Physics cannot vary apart from its invariants*, *Modal availability cannot be tuned*, with M ⊨ Q as Mathlib's semantic consequence | Done |
 | `Inside/Corollaries` | §§2.1, 2.5, 2.9.4, 3.6: possibility never empty, each condition necessary, sufficiency binds, *Ground-Candidate Partition* over all twenty-seven profiles | Done |
 | `Inside/Cycle/PhaseClosure` | §4.6.5, Finite Reversible Phase Closure, and the headline *The universe cycles* (`theUniverseCycles`) | Done |
+| `Inside/Cycle/CycleModal` | §4.6.5, the cycle’s modal standing: actual and necessarily possible (`theCycleIsNecessarilyPossible`), not thereby necessary (`necessaryPossibilityIsNotNecessity`) | Done |
 | `Inside/Cycle/DominanceCrossing` | §4.6.5, Integrated Dominance Crossing | Done |
 | `Inside/Cycle/Bridge` | §4.6.5: the crossing gives the expansion → contraction edge of the phase order | Done |
 | `Outside/Modal` | Chapters 7, 8 and 10: S5 transfer and parity, no rescue without symmetry, Non-Propagation, invariance, restriction | Done |
