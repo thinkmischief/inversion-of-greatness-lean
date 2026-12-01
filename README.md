@@ -55,4 +55,4 @@ lake build
 
 ## License
 
-Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), matching the book and archival deposit.
+MIT ([LICENSE](LICENSE)), as the book's Copyright page states for source files. The book itself is licensed CC BY-NC 4.0.
