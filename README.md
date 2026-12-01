@@ -27,6 +27,8 @@ The book closes Nature off from the inside (Chapters 1–4) and closes it agains
 | `Formal/CrossingAmbiguity` | Appendix F, *Exponential Crossing Ambiguity*: the family count (2^m − 2 registrations, shared shadows, 2^(m−1) − 1 classes) for every m; the maximality clause is not formalized | Done |
 | `Capstone` | Appendix B line 14 and selected outside results, with shared Reality–Nature premises | Done |
 
+Which book results are proved, taken as inputs, or still to add: [INSIDE-MAP.md](INSIDE-MAP.md) for Chapters 2–4, [OUTSIDE-MAP.md](OUTSIDE-MAP.md) for Chapters 7–12.
+
 The capstone uses one Reality–Nature identity and coverage package across both halves. The predicates for time, space, and substance at an evaluation and at a concrete operation are separate inputs. `theInversionOfGreatnessJoined` relates them through `Realization` (§§2.4.7, 2.6.8, 2.6.10): the actual witness and every concrete work realize the evaluation-level conditions where they occur. Its conclusion about the contentless-God description uses a separately supplied `isWay` predicate. The premise ledger records these modeling limits.
 
 Only results with a deductive skeleton belong here. The ethics and politics chapters, and argument that rests on judgment, stay in the manuscript.
