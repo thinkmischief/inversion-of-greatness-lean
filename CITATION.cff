@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these proof checks, please cite them as below."
+title: "The Inversion of Greatness: Lean proof checks"
+authors:
+  - name: "Procyon"
+version: "0.2.8"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/thinkmischief/inversion-of-greatness-lean"
+url: "https://inversionofgreatness.org"
+keywords:
+  - lean4
+  - mathlib
+  - formal verification
+  - modal logic
+  - metaphysics
+abstract: "Machine-checked Lean 4 proofs of the core results of the book The Inversion of Greatness: the modal argument that time, space, and substance are necessary, the identity of Reality and Nature, and the structure of the cosmic cycle. Philosophical premises enter as named hypotheses, mapped to their sources in PREMISES.md."
