@@ -5,6 +5,7 @@ authors:
   - name: "Procyon"
 version: "0.2.8"
 date-released: "2026-12-01"
+doi: "10.5281/zenodo.24735700"
 license: MIT
 repository-code: "https://github.com/thinkmischief/inversion-of-greatness-lean"
 url: "https://inversionofgreatness.org"
