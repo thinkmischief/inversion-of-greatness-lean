@@ -14,6 +14,7 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *Possibility and impossibility are never empty* | 2.1 | `possibilityNeverEmpty` (`Inside/Corollaries`) | Proved |
 | *Modal Constitution* | 2.1 | encoded in the one-range inputs `oneRange` and `evaluationInvariance` | Input |
 | *Change is necessarily possible* | 2.3 | `changeNecessarilyPossible` (lines 8–9) | Proved |
+| *A witnessed operation is necessarily possible* | 5.18 | `witnessedOperationNecessarilyPossible` | Proved |
 | *Change requires time, space, and substance* | 2.4 | `changeRequiresThreeConditionsFromReflection`, `movementRequiresThreeConditions` (line 10) | Proved from the limb criteria |
 | *What the bilateral line establishes* | 2.4 | `ReflectiveRoute.capacityProvidesCriteria` | Input |
 | *Concrete work incurs the conditions* | 2.4 | `Outside/NoBeyond` instance | Proved (see OUTSIDE-MAP) |

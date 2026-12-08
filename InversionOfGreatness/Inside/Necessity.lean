@@ -308,6 +308,22 @@ example :
   refine ⟨fun _ impossible => impossible.elim, fun identity => ?_⟩
   exact (identity ()).2 ⟨trivial, trivial, trivial⟩
 
+/-- *A witnessed operation is necessarily possible* (§5.18): the Chapter 5 cores.
+An operation witnessed as actual has necessary possibility. This is the general
+form of `changeNecessarilyPossible`; it lifts the operation, never its content. -/
+theorem witnessedOperationNecessarilyPossible
+    (capacity : Content → Prop)
+    (possibleAt : Evaluation → Content → Prop)
+    (evaluationInvariance :
+      ∀ evaluation content, possibleAt evaluation content ↔ capacity content)
+    (actualEvaluation : Evaluation) (operation : Content)
+    (witnessed : Prop)
+    (witness : witnessed)
+    (witnessImpliesPossibility : witnessed → possibleAt actualEvaluation operation) :
+    Necessary (fun evaluation => possibleAt evaluation operation) :=
+  changeNecessarilyPossible capacity possibleAt evaluationInvariance actualEvaluation
+    operation witnessed witness witnessImpliesPossibility
+
 #print axioms modalIdentity
 
 end InversionOfGreatness

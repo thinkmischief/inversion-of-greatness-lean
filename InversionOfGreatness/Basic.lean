@@ -10,7 +10,7 @@ namespace InversionOfGreatness
 
 universe u
 
-/-- Truth at every real evaluation (§1.2.3, §2.1). -/
+/-- Truth at every real evaluation (§1.2.2, §2.1). -/
 def Necessary {Evaluation : Type u} (claim : Evaluation → Prop) : Prop :=
   ∀ evaluation, claim evaluation
 
