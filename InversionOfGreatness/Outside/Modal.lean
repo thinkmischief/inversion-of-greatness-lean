@@ -146,7 +146,7 @@ theorem noParticularChangeIsNecessary :
   · intro necessary
     exact absurd (necessary false trivial) (by decide)
 
-/-- Some change is necessary (§2.9.1) comes from the frozen-world
+/-- Necessarily, something changes (§2.9.1) comes from the frozen-world
 premise (§2.4.10): wherever the conditions hold, some change occurs.
 The countermodel above shows that the identity of the conditions with
 possible change does not supply this step. -/
@@ -157,7 +157,7 @@ theorem someChangeNecessaryFromFrozenWorld {sees : World → World → Prop}
     Box sees someChange w :=
   necessaryGroundGivesNecessaryResult conditionsNecessary frozenWorldHasNoHistory
 
-/-- Some change is necessary (§2.9.1) straight from the necessary
+/-- Necessarily, something changes (§2.9.1) straight from the necessary
 possibility of change (§2.3): without change there is no capacity for
 change. Where no change ever occurs, the moments collapse into one and
 the conditions are absent (§2.4.10); Reality's capacity for change

@@ -2,7 +2,7 @@
 
 Which results in Chapters 7–12 have a deductive skeleton checked in Lean, what each rests on, and what stays in the manuscript.
 
-`Outside/Modal` and `Outside/NoBeyond` check the 15 spine results at the scope listed below, and `Capstone` combines Appendix B line 14 with selected outside results using one Reality–Nature identity and coverage package. The fork itself covers *No unconditioned ground*, the *Grounding-Contact Trilemma* and *No Way Possible*. *Isolation is not separation*, *The Missing Clause* and *No Concrete Emergence from Non-Time* are included in `Outside/NoBeyond`; the first and third carry a countermodel for the premise each adds. Tier B is organized by chapter in `Outside/Attributes` (Chapter 11), `Outside/ClassicalGrounds` (Chapter 10) and `Outside/Rivals` (Chapters 7–9). Results left in the manuscript are listed per batch below, with the reason.
+`Outside/Modal` and `Outside/NoBeyond` check the 15 spine results at the scope listed below, and `Capstone` combines Pipeline line 9 (Appendix B) with selected outside results using one Reality–Nature identity and coverage package. The fork itself covers *No unconditioned ground*, the *Grounding-Contact Trilemma* and *No Way Possible*. *Isolation is not separation*, *The Missing Clause* and *No Concrete Emergence from Non-Time* are included in `Outside/NoBeyond`; the first and third carry a countermodel for the premise each adds. Tier B is organized by chapter in `Outside/Attributes` (Chapter 11), `Outside/ClassicalGrounds` (Chapter 10) and `Outside/Rivals` (Chapters 7–9). Results left in the manuscript are listed per batch below, with the reason.
 
 ## The finding
 
@@ -22,17 +22,17 @@ Module `Outside/NoBeyond`: one generic theorem, then these as instances.
 
 | Result | Section | Branches used | Inside results it rests on |
 | --- | --- | --- | --- |
-| *Concrete work incurs the conditions* | §2.4 | 1, 2, 3 | The manuscript draws on line 10 and separate criteria for the roles at concrete operations (§2.4.7). Lean supplies the change-token statement as an item-level premise. |
+| *Concrete work incurs the conditions* | §2.4 | 1, 2, 3 | The manuscript draws on Pipeline line 4 and separate criteria for the roles at concrete operations (§2.4.7). Lean supplies the change-token statement as an item-level premise. |
 | *No unconditioned ground* | §2.9 | 2 | Abstracta Fork, Concreteness Fork, Univocity of Existence |
 | *No Unconditioned Essence* (coverage clauses) | §7.2.1 | 2, 3 | Lean locates real items in Nature under the supplied fork. The bearer and explanatory-priority claims remain in the manuscript. |
 | *Isolation is not separation* | §7.2.3 | 2 | *What tells things apart is structure*, *Reality is Nature* |
-| *The Missing Clause* | §7.2.5 | 2, 3 | *Grounding requires differentiated terms*, No-Individuating-Surplus Criterion |
-| *No Concrete Emergence from Non-Time* | §8.1.2 | 1, plus a formal-or-concrete fork | Transition Closure, Real Transformation Closure, Framework-Invariance, *Concrete work incurs the conditions* |
+| *Recombination can’t supply its own limits* | §7.2.5 | 2, 3 | *Grounding requires differentiated terms*, No-Individuating-Surplus Criterion |
+| *No concrete emergence from non-time* | §8.1.2 | 1, plus a formal-or-concrete fork | A state that can’t change can’t start changing, Real Transformation Closure, Change needs time, space, and substance in any physical theory, *Concrete work incurs the conditions* |
 | *Grounding-Contact Trilemma* | §10.4 | 1, 2, 3 | All three spine inputs |
 | *No Outside Selector* (coverage clauses) | §10.4 | 1, 2, 3 | Lean checks the work, coverage, and possibility clauses. The distinction between selecting a subconfiguration and explaining total actuality remains in the manuscript. |
-| *Aseity Forfeiture* | §11.1 | 1 | *To exist is to occupy time, space, and substance*, *Nature is time, space, and substance* |
-| *No Divine Addition* | §11.10 | 1, 2, 3 | Actuality, *Necessity entails Possibility*, *Possible means there is a way*, *Reality is Nature*, *No Unconditioned Essence*, *What tells things apart is structure* |
-| *No Supernature* | §11.10 | 1, 2, 3 | *No Divine Addition*, *No Outside Selector*, *Nothing never was and never could be* |
+| *A god who acts within Nature depends on it* | §11.1 | 1 | *To exist is to occupy time, space, and substance*, *Nature is time, space, and substance* |
+| *No divine addition* | §11.10 | 1, 2, 3 | Actuality, *Necessity entails Possibility*, *Possible means there is a way*, *Reality is Nature*, *No Unconditioned Essence*, *What tells things apart is structure* |
+| *No supernature* | §11.10 | 1, 2, 3 | *No Divine Addition*, *No Outside Selector*, *Nothing never was and never could be* |
 | *No Way Possible* | §11.10 | 3 | *Possible means there is a way* |
 | *The contentless God has no referent* (concrete-work case) | §11.10 | 1, 3 | Lean assumes modeled agency is concrete work and rules out a withdrawn agent among the supplied ways. |
 | *The Modal Ontological Reductio* (concrete-work case) | §10.1.1 | 1, 3 | Lean assumes the modeled personal powers are concrete work. Each definition inherits the same withdrawal predicate. |
@@ -44,10 +44,10 @@ Module `Outside/Modal`: a small possible-worlds semantics. Most of the inside ha
 
 | Result | Section | What Lean checks |
 | --- | --- | --- |
-| *Possibility-Premise Burden* | §10.1.1 | In S5, ◇□G gives □G, and S5 alone settles neither ◇□G nor ◇□¬G: two models, one each way. |
+| *The ontological argument never earns its possibility premise* | §10.1.1 | In S5, ◇□G gives □G, and S5 alone settles neither ◇□G nor ◇□¬G: two models, one each way. |
 | *Necessary abstracta need a possibility premise* (S5 Parity) | §8.1.5 | ◇□A and ◇□¬A cannot both hold in S5, and S5 does not choose between them. Shares its proof with the row above. |
-| *No Rescue by Changing the Modal Logic* | §10.1.1 | Without axiom 5, ◇□G does not give □G: a countermodel. |
-| *Constitutive Grounding Non-Propagation* | §8.2.5 | □P and □(P → Q) give □Q, but □(T ∧ S ∧ Φ) together with □(full ground → change) does not give □(change): a countermodel. This checks the book's own scope claim that no particular change follows. |
+| *No rescue by changing the modal logic* | §10.1.1 | Without axiom 5, ◇□G does not give □G: a countermodel. |
+| *Possible change and its conditions are one fact* | §8.2.5 | □P and □(P → Q) give □Q, but □(T ∧ S ∧ Φ) together with □(full ground → change) does not give □(change): a countermodel. This checks the book's own scope claim that no particular change follows. |
 | *Whatever makes possibility vary is necessary* | §7.2.1 | Over a frame where every world sees every world, possibility cannot vary between evaluations; variation needs a restricted frame. Links to the inside half's `oneRange`. |
 | *Restriction adds nothing* | §7.3.1 | A modal base that selects a subset of genuine alternatives introduces no alternative outside the domain. |
 | *The Modal Trilemma* | §7.2.1 | Exhaustive three-way modal classification, from *Every claim is possible or not*. |

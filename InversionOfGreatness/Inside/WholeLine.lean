@@ -2,10 +2,10 @@ import InversionOfGreatness.Inside.Necessity
 import InversionOfGreatness.Inside.Identity
 
 /-!
-# The whole line (Appendix B line 14)
+# The whole line (Pipeline line 9)
 
-Conjoins the identity (line 13) with the necessity of the three
-conditions (line 11). This is the inside half's conclusion and the
+Conjoins the identity (line 8) with the necessity of the three
+conditions (line 5). This is the inside half's conclusion and the
 first input to the book's capstone theorem.
 -/
 

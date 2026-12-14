@@ -1,12 +1,12 @@
 import InversionOfGreatness.Basic
 
 /-!
-# Necessity of the three conditions (Appendix B lines 1–11)
+# Necessity of the three conditions (S5 Bottleneck, Pipeline lines 1–5)
 
 From No Beyond and the one assessed range to the necessity of
 T, S and Φ (§§1.1–1.2, §2.1, §2.2, §§2.4.1–2.4.5). The actual change
 witness and actuality-to-possibility are explicit hypotheses. The
-reflective route derives line 10 from its separately stated premises.
+reflective route derives Pipeline line 4 from its separately stated premises.
 The movement route (§2.4.6) reaches the same conclusion from actual
 displacement, without Attention Crosses a Real Separation, and either route
 suffices.

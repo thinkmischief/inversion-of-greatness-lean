@@ -1,9 +1,9 @@
 import InversionOfGreatness.Basic
 
 /-!
-# Reality–Nature identity (Appendix B lines 12–13)
+# Reality–Nature identity (Pipeline lines 6 and 8)
 
-Line 12's realizer reading (§2.6.10) and the coverage, individuation
+Line 6's realizer reading (§2.6.10) and the coverage, individuation
 and no-surplus steps of §2.8.3. The two wholes are independently
 supplied, and the manuscript's defenses of the coverage inputs stay
 outside the proof.

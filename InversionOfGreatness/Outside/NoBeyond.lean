@@ -409,7 +409,7 @@ theorem missingClause
 recovery of time is formal or concrete; a formal one generates no
 concrete temporal world; a concrete one is a real transformation (Real
 Transformation Closure, §3.5); and local transition-capacity cannot
-switch on from a state that lacks it (Transition Closure, §3.1.2). -/
+switch on from a state that lacks it (A state that can’t change can’t start changing, §3.1.2). -/
 structure RecoveryOfTime (Item : Type w) (conditions : ConditionsAtItems Item) where
   formal : Item → Prop
   concrete : Item → Prop
@@ -446,7 +446,7 @@ theorem noConcreteEmergenceFromNonTime (conditions : ConditionsAtItems Item)
       (recoveries.transitionClosure recovery base recovers
         (recoveries.generatedTimeHasCapacity recovery generates))
 
-/-- Countermodel: without Transition Closure, a state with no
+/-- Countermodel: without the §3.1.2 result, a state with no
 transition-capacity can be followed by a recovery that has it. -/
 example : ∃ (capacity nonTime : Bool → Prop) (recoversFrom : Bool → Bool → Prop),
     (∀ base, nonTime base → ¬ capacity base) ∧

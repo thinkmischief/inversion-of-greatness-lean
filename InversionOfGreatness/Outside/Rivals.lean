@@ -87,7 +87,8 @@ theorem conditionsOnThereBeingAMind {mind : Item} (grounds state encodes sustain
 
 /-- *The substrate must differentiate too* (§9.5). A substrate that
 produces a concrete alter differentiates it from others. If the
-producing is a happening, Transition Closure makes the substrate
+producing is a happening, the §3.1.2 result (a state that can’t change can’t start
+changing) makes the substrate
 temporal; if it is timeless constitution, the Encoding Dilemma places
 T, S and Φ at the substrate hosting the alter's live states. Either way
 the substrate is differentiated and temporal; only the temporality of

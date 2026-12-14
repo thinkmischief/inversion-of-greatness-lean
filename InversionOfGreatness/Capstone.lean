@@ -4,7 +4,7 @@ import InversionOfGreatness.Outside.NoBeyond
 /-!
 # The capstone
 
-This theorem combines Appendix B line 14 with selected outside results
+This theorem combines Pipeline line 9 (Appendix B) with selected outside results
 from §§10.4 and 11.10. Both halves use the same `identity` premises for
 Reality, Nature and real content.
 

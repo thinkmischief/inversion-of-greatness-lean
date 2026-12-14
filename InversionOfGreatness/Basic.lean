@@ -21,7 +21,7 @@ def ThreeConditions {Evaluation : Type u}
 
 /-- Possible over the one range (§2.1.4): the claim holds at some real evaluation.
 The definition doesn’t mention the evaluation it is assessed from, so possibility
-never varies with it (*Possibility and impossibility never vary*, §2.1.6). -/
+never varies with it (*Possibility and impossibility never vary*, §2.1.5). -/
 def PossiblyHolds {Evaluation : Type u} (claim : Evaluation → Prop) : Prop :=
   ∃ evaluation, claim evaluation
 

@@ -1,5 +1,5 @@
 /-!
-# The null-state reductio (§3.2.6)
+# The absolute-absence reductio (§3.2.6)
 
 Independent of Appendix B. Distinguishes absolute absence from the
 joint absence of the three conditions. The extension to joint absence
@@ -137,7 +137,7 @@ theorem noFreeStandingResidueFromExistence {Basis : Type w}
   obtain ⟨basis, present⟩ := factsHaveBearers candidate fact holds
   exact jointAbsence.1 (presentBearersStandInTime candidate basis present)
 
-/-- Conditional (see the section note). The Null-State Reductio for joint absence with the residue thesis
+/-- Conditional (see the section note). The Absolute Absence Reductio for joint absence with the residue thesis
 from the bearer inputs (see the section note). -/
 theorem jointAbsenceImpossibleFromExistence {Basis : Type w}
     (possible : (Candidate → Prop) → Prop)
@@ -187,7 +187,7 @@ theorem determinateWaysContainChange {Basis : Type w}
   exact timeIsSuccessionOfDifferingStates candidate
     (presentBearersStandInTime candidate basis present)
 
-/-- Conditional (see the section note). *Some change is necessary* (□C, §2.9.1) from the bearer inputs: no possible
+/-- Conditional (see the section note). *Necessarily, something changes* (□C, §2.9.1) from the bearer inputs: no possible
 way is changeless. §2.9.1 reaches □C from *Nature is necessary* and the
 Frozen-World Test; this route replaces those with the bearer inputs. -/
 theorem someChangeIsNecessary {Basis : Type w}

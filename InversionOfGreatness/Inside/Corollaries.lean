@@ -22,7 +22,7 @@ theorem possibilityNeverEmpty (actualEvaluation : Evaluation) :
     Necessary (fun _ : Evaluation => PossiblyHolds (fun _ : Evaluation => True)) :=
   fun _ => ⟨actualEvaluation, trivial⟩
 
-/-- *Necessity of Each Condition* (§2.5): □(T ∧ S ∧ Φ) gives □T, □S and □Φ, since
+/-- *Each condition is necessary* (§2.5): □(T ∧ S ∧ Φ) gives □T, □S and □Φ, since
 necessity distributes over conjunction. -/
 theorem necessityOfEachCondition
     (temporality spatiality substantiality : Evaluation → Prop)
