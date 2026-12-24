@@ -68,7 +68,7 @@ structure RealityNatureCoverage (Whole : Type u) (Field : Type v) (Item : Type w
   realityIsWhole : ∀ item, belongs reality item ↔ real item
   natureContentsAreReal :
     ∀ item, NatureContents fieldContent articulation abstraction item → real item
-  -- Univocal Existence (4a), concrete non-addition (3) and the Abstracta Fork (4).
+  -- Univocal Existence (4a), concrete non-addition (3) and the Abstract Object Fork (4).
   univocalExistence :
     ∀ item, real item → fieldContent item ∨ concreteOccupant item ∨ abstractum item
   concreteNonAddition : ∀ item, concreteOccupant item → articulation item

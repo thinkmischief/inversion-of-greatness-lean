@@ -6,7 +6,7 @@ import InversionOfGreatness.Inside.Cycle.PhaseClosure
 
 `periodicDominanceOrder` takes the edge from expansion dominance to
 contraction dominance as a hypothesis. The book derives that edge from
-Integrated Dominance Crossing: the global rate passes strictly from
+*An expansion that slows past zero becomes a contraction*: the global rate passes strictly from
 positive to negative, with no interval at zero, so "compression dominance
 is the next regime, with no interval of zero expansion between".
 
@@ -33,7 +33,7 @@ def StrictSignChange (H : ℝ → ℝ) (start stop : ℝ) : Prop :=
     (∀ t ∈ Icc start stop, t < crossing → 0 < H t) ∧
     (∀ t ∈ Icc start stop, crossing < t → H t < 0)
 
-/-- Integrated Dominance Crossing, with net reduction positive at every
+/-- *An expansion that slows past zero becomes a contraction*, with net reduction positive at every
 zero, gives a strict sign change. -/
 theorem crossingGivesStrictSignChange
     {H A : ℝ → ℝ} {start stop : ℝ} (startBeforeStop : start < stop)
@@ -67,7 +67,7 @@ theorem expansionDominanceToContractionDominanceFromCrossing
 
 /-- The periodic order of the two dominance regimes and the bounce, with
 the expansion-to-contraction edge derived rather than assumed. The other
-two edges remain inputs: Single-Boundary Restoration and conditional
+two edges remain inputs: *Every squeeze packs everything to the same limit* and conditional
 re-expansion. -/
 theorem periodicDominanceOrderFromCrossing
     (next : Phase → Phase)

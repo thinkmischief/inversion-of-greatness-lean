@@ -5,9 +5,9 @@ import Mathlib.Topology.Algebra.Order.Compact
 import Mathlib.Topology.Order.IntermediateValue
 
 /-!
-# Integrated Dominance Crossing
+# *An expansion that slows past zero becomes a contraction*
 
-Source: Chapter 4, §4.6.5 (Finite Expansion Dominance and Integrated Dominance Crossing).
+Source: Chapter 4, §4.6.5 (*Every expansion slows to a turn in finite time* and *An expansion that slows past zero becomes a contraction*).
 Uses Mathlib v4.8.0 (Lean 4.8.0). Build with `lake build` from the project folder.
 
 `H` is the totality-scale expansion rate. `A = -H'` measures the net reduction

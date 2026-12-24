@@ -17,17 +17,17 @@ The book closes Nature off from the inside (Chapters 1–4) and closes it agains
 | `Inside/WholeLine` | Appendix B: Pipeline line 9 | Done |
 | `Inside/NullState` | §3.2.6, No-World Reductio | Done |
 | `Inside/Realization` | §3.5: *Whatever realizes a structure carries its theorems*, *Physics cannot vary apart from its invariants*, *Modal availability cannot be tuned*, with M ⊨ Q as Mathlib's semantic consequence | Done |
-| `Inside/Corollaries` | §§2.1, 2.5, 2.9.4, 3.6: possibility never empty, each condition necessary, sufficiency binds, *Ground-Candidate Partition* over all twenty-seven profiles | Done |
-| `Inside/Cycle/PhaseClosure` | §4.6.5, Finite Reversible Phase Closure, and the headline *The universe cycles* (`theUniverseCycles`) | Done |
+| `Inside/Corollaries` | §§2.1, 2.5, 2.9.4, 3.6: possibility never empty, each condition necessary, sufficiency binds, *A ground has each condition, stands in for it, or lacks it* over all twenty-seven profiles | Done |
+| `Inside/Cycle/PhaseClosure` | §4.6.5, *Finitely many phases, each with one successor, make a loop*, and the headline *The universe cycles* (`theUniverseCycles`) | Done |
 | `Inside/Cycle/CycleModal` | §4.6.5, the cycle’s modal standing: actual and necessarily possible (`theCycleIsNecessarilyPossible`), not thereby necessary (`necessaryPossibilityIsNotNecessity`) | Done |
-| `Inside/Cycle/DominanceCrossing` | §4.6.5, Integrated Dominance Crossing | Done |
+| `Inside/Cycle/DominanceCrossing` | §4.6.5, *An expansion that slows past zero becomes a contraction* | Done |
 | `Inside/Cycle/Bridge` | §4.6.5: the crossing gives the expansion → contraction edge of the phase order | Done |
 | `Outside/Modal` | Chapters 7, 8 and 10: S5 transfer and parity, no rescue without symmetry, Non-Propagation, invariance, restriction | Done |
-| `Outside/NoBeyond` | Chapters 2, 7, 10 and 11: the three-way fork, then *No Divine Addition*, *No Supernature*, concrete-work versions of the contentless-God and modal ontological arguments, *Aseity Forfeiture*, and scoped cases of *No Creator of Nature* | Done |
+| `Outside/NoBeyond` | Chapters 2, 7, 10 and 11: the three-way fork, then *No divine addition*, *No supernature*, concrete-work versions of the contentless-God and modal ontological arguments, *A god who acts within Nature depends on it*, and scoped cases of *No Creator of Nature* | Done |
 | `Outside/Attributes` | Chapter 11: seven attribute closures (Infinity, Simplicity, predicate content, Creation, the Creator relation, Omniscience, Presence) | Done |
 | `Outside/ClassicalGrounds` | Chapter 10: eminent content, subsistence, the Creation Fork, grounds of logic, the catuṣkoṭi | Done |
 | `Outside/Rivals` | Chapters 7–9: the powers base, Platonic Forms, a grounding mind, a cosmic substrate | Done |
-| `Formal/CrossingAmbiguity` | Appendix F, *Exponential Crossing Ambiguity*: the family count (2^m − 2 registrations, shared shadows, 2^(m−1) − 1 classes) for every m; the maximality clause is not formalized | Done |
+| `Formal/CrossingAmbiguity` | Appendix F, *Two bearers’ pairwise record misses exponentially many histories*: the family count (2^m − 2 registrations, shared shadows, 2^(m−1) − 1 classes) for every m; the maximality clause is not formalized | Done |
 | `Capstone` | Appendix B: Pipeline line 9 and selected outside results, with shared Reality–Nature premises | Done |
 
 Which book results are proved, taken as inputs, or still to add: [INSIDE-MAP.md](INSIDE-MAP.md) for Chapters 2–4, [OUTSIDE-MAP.md](OUTSIDE-MAP.md) for Chapters 7–12.

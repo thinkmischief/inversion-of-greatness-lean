@@ -5,7 +5,7 @@ import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Fintype.BigOperators
 
 /-!
-# Exponential Crossing Ambiguity: the family count (Appendix F)
+# *Two bearers’ pairwise record misses exponentially many histories*: the family count (Appendix F)
 
 Two bearers over `m` times between two positions, `false` and `true`.
 A complementary registration puts the bearers at opposite positions at every

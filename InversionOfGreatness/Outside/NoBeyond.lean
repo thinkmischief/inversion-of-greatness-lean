@@ -141,7 +141,7 @@ theorem withdrawnWorkerImpossible (conditions : ConditionsAtItems Item)
 
 /-! ## The rivals -/
 
-/-- *No Divine Addition* (§11.10). A God claimed to be actual or necessary
+/-- *No divine addition* (§11.10). A God claimed to be actual or necessary
 must be possible, so it has a determinate way to be, and every such way
 lies within Nature. -/
 theorem noDivineAddition
@@ -153,7 +153,7 @@ theorem noDivineAddition
   (possibleCandidatesLieWithinNature coverage modality god).1
     (actualityOrNecessityEntailsPossibility claimed)
 
-/-- Coverage clauses of *No Unconditioned Essence* (§7.2.1). The supplied
+/-- Coverage clauses of *No unconditioned essence* (§7.2.1). The supplied
 fork treats essence as a constitutive truth, a real ground and relation,
 or an unspecified proposal. The result locates the named items in
 Nature in the first two branches. Independence from a bearer and
@@ -171,7 +171,7 @@ theorem noUnconditionedEssence
       realIsWithinNature coverage realRelation⟩)
   · exact Or.inr (Or.inr unspecified)
 
-/-- Coverage clauses of *No Outside Selector* (§10.4). Concrete
+/-- Coverage clauses of *No outside selector* (§10.4). Concrete
 selection incurs the conditions, real selectors are within Nature,
 and possibility requires a determinate way. These clauses concern the
 selector. The distinction between explaining a subconfiguration and
@@ -188,7 +188,7 @@ theorem noOutsideSelector
   ⟨concreteWorkIncursConditions, realIsWithinNature coverage,
     (possibleCandidatesLieWithinNature coverage modality selector).2⟩
 
-/-- *No Supernature* (§11.10). No concrete agent is exempt from the
+/-- *No supernature* (§11.10). No concrete agent is exempt from the
 conditions, nothing real stands outside Nature or is added to it, and
 every way a possible candidate could be lies within Nature. -/
 theorem noSupernature
@@ -242,7 +242,7 @@ theorem modalOntologicalReductio (conditions : ConditionsAtItems Item)
     (fun item ⟨withdrawn, great⟩ =>
       ⟨withdrawn, personalPowersAreConcreteWork item (greatnessIncludesPersonalPowers item great)⟩)
 
-/-- *Aseity Forfeiture* (§11.1). A deity embedded in temporal, relational
+/-- *A god who acts within Nature depends on it* (§11.1). A deity embedded in temporal, relational
 and active roles does concrete work, so it depends constitutively on the
 conditions and is not their independent ground. -/
 theorem aseityForfeiture (conditions : ConditionsAtItems Item)
@@ -379,7 +379,7 @@ example : ∃ (real : Bool → Prop) (differentiates : Bool → Bool → Bool �
 
 /-! ## Admissibility conditions (§7.2.5) -/
 
-/-- *The Missing Clause* (§7.2.5). Recombination's admissibility
+/-- *Recombination can’t supply its own limits* (§7.2.5). Recombination's admissibility
 condition is grounded in the natures of real elements, or is a primitive
 with determinate constraining work, or makes no further difference from
 the structural constraint already identified. On every reading it lies
@@ -405,7 +405,7 @@ theorem missingClause
 
 /-! ## Time does not emerge from non-time (§8.1.2) -/
 
-/-- The inputs of *No Concrete Emergence from Non-Time* (§8.1.2). A
+/-- The inputs of *No concrete emergence from non-time* (§8.1.2). A
 recovery of time is formal or concrete; a formal one generates no
 concrete temporal world; a concrete one is a real transformation (Real
 Transformation Closure, §3.5); and local transition-capacity cannot
@@ -426,7 +426,7 @@ structure RecoveryOfTime (Item : Type w) (conditions : ConditionsAtItems Item) w
     recoversFrom recovery base → transitionCapacity recovery → transitionCapacity base
   nonTimeLacksCapacity : ∀ base, completeNonTime base → ¬ transitionCapacity base
 
-/-- *No Concrete Emergence from Non-Time* (§8.1.2). Whatever generates a
+/-- *No concrete emergence from non-time* (§8.1.2). Whatever generates a
 concrete temporal world is a concrete recovery and incurs T, S and Φ at
 the recovery itself; and no such recovery proceeds from the complete
 absence of time. -/

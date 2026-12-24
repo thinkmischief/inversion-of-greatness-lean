@@ -9,7 +9,7 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | Result | § | Lean | Status |
 | --- | --- | --- | --- |
 | *Reality either has the capacity for something, or it doesn’t* | 2.1 | `modalStatusExhaustive`; `modalStatusInvariant` needs no bivalence hypothesis | Proved |
-| *Necessity entails Possibility* | 2.1 | `necessaryIsPossible` | Proved |
+| *Whatever is necessary is also possible* | 2.1 | `necessaryIsPossible` | Proved |
 | *Possibility and impossibility never vary* | 2.1 | `modalStatusInvariant`, `possibilityInvariantOverOneRange` | Proved |
 | *Possibility and impossibility are never empty* | 2.1 | `possibilityNeverEmpty` (`Inside/Corollaries`) | Proved |
 | *To be possible is to be within Reality’s capacity* | 2.1 | encoded in the one-range inputs `oneRange` and `evaluationInvariance` | Input |
@@ -73,13 +73,13 @@ Which Theorem, Lemma and Corollary boxes in Chapters 2–4 are checked in Lean, 
 | *No first cycle* | 4.6 | `pastChainFromPredecessors`, `finitePhaseReturnFromPredecessors` | Proved, from `hasPredecessor` |
 | *The present expansion ends as earlier ones did* | 4.6 | `contractionDominanceFromEarlierTurnaround`, `periodicDominanceOrderFromEarlierTurnaround` | Proved |
 | *Every squeeze ends in the same packed state* | 4.6 | `cover`, `sameTurnaroundConditions` | Input |
-| *The universe cycles*; *The Cycle* | 4.6 | `theUniverseCycles`, on the earlier-turnaround route; `theCycleIsNecessarilyPossible` | Proved (2026-11-30): never began, never ends, the order repeats; (2026-12-01) actual and necessarily possible, with `necessaryPossibilityIsNotNecessity` showing □◇ doesn’t give □ |
-| *Bounce Recurrence*; *Relational Phase Closure* | 4.6 | `theUniverseCycles`, `periodicDominanceOrder`, `occupiedPastChain` | Proved in substance |
-| *Conditional Phase Recurrence*; *Phase-Configuration Propagation* | 4.6 | instances of `sufficientConditionsBindNecessarily` and `realizedSufficientConditionGuaranteesResult` | Proved in substance |
+| *The universe cycles*; *Each cycle restores the gradients the last one spent* | 4.6 | `theUniverseCycles`, on the earlier-turnaround route; `theCycleIsNecessarilyPossible` | Proved (2026-11-30): never began, never ends, the order repeats; (2026-12-01) actual and necessarily possible, with `necessaryPossibilityIsNotNecessity` showing □◇ doesn’t give □ |
+| *The bounce comes again, with no first and no last*; *The three phases close into a loop* | 4.6 | `theUniverseCycles`, `periodicDominanceOrder`, `occupiedPastChain` | Proved in substance |
+| *Every bounce of the same kind brings an expansion*; *Each kind of phase has one next phase* | 4.6 | instances of `sufficientConditionsBindNecessarily` and `realizedSufficientConditionGuaranteesResult` | Proved in substance |
 | *Once a phase repeats, the history repeats from there* | 4.6 | `repeatedPhasePropagation` | Proved (2026-11-30) |
 | *A long enough past puts the present on the loop* | 4.6 | `finitePastDepthRecurrence`, by Mathlib’s pigeonhole | Proved (2026-11-30) |
-| *Past-Convergence Phase Closure*; *Phase Recurrence Without Token Recurrence* | 4.6 | ledger rows (gradients, Endless Productive Continuation) | Stays (physics premises) |
-| *No Stable Zero-Extension*, *No Changeless Duration*, *Convergence-Realizer Profile*, *Bidirectional Modal Capacity*, *Dominance-Scale Bidirectional Capacity* | 4.6 | ledger rows | Stays (physics and modal capacity) |
+| *The past runs through the same three phases*; *The same kind of phase recurs, not the same contents* | 4.6 | ledger rows (gradients, *Productive change always comes again*) | Stays (physics premises) |
+| *No stable zero-extension*, *No changeless duration*, *If the whole contracts, something physical does the contracting*, *Reality can always draw together and spread apart*, *The whole can always contract, bounce, and expand* | 4.6 | ledger rows | Stays (physics and modal capacity) |
 | *Reality, Nature, and the universe are one* | 4.9 | not in Lean | Read the box first |
 
 ## Recommended additions, in order

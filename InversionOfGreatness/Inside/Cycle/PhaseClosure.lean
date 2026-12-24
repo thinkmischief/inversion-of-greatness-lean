@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.Card
 
 /-!
-# Finite Reversible Phase Closure
+# *Finitely many phases, each with one successor, make a loop*
 
 Lean 4.8.0 formalization of the finite reversible branch in §4.6.5
 of The Inversion of Greatness. `Phase` denotes successor-complete
@@ -357,9 +357,9 @@ theorem occupiedPastChain (next : Phase → Phase) (occupied : Phase → Prop)
 /-- *The universe cycles* (§4.6.5), on the earlier-turnaround route, joined into one
 statement. Inputs, each argued for in the book (see PREMISES.md): `threeTypes`,
 every phase type is contraction dominance, the bounce, or expansion dominance
-(*Total Phase Quotient*); `sameTurnaroundConditions` and `earlierTurnaround`, the
+(*Every state of the whole is expanding, contracting, or bouncing*); `sameTurnaroundConditions` and `earlierTurnaround`, the
 earlier expansion has the present expansion's type and turned into contraction
-(*One Bound, One Type*; *The present expansion ends as earlier ones did*); the two
+(*Every squeeze ends in the same packed state*; *The present expansion ends as earlier ones did*); the two
 restoration edges (§4.6, where compression ends); `hasPredecessor` (*No Past-Eternal
 Phase*); and `presentOccupied`, the present phase is actual.
 
@@ -407,7 +407,7 @@ theorem theUniverseCycles
   rw [phaseAfterAdd, atBounce]
   exact (order steps).1
 
-/-- *Repeated-Phase Propagation* (§4.6.5): under one successor function, once a
+/-- *Once a phase repeats, the history repeats from there* (§4.6.5): under one successor function, once a
 phase-type repeats, everything after it repeats with the same period. -/
 theorem repeatedPhasePropagation (next : Phase → Phase) (start : Phase) (first second : Nat)
     (same : phaseAfter next start first = phaseAfter next start second) :
@@ -415,7 +415,7 @@ theorem repeatedPhasePropagation (next : Phase → Phase) (start : Phase) (first
   intro steps
   rw [phaseAfterAdd, phaseAfterAdd, same]
 
-/-- *Finite-Past-Depth Recurrence* (§4.6.5): with finitely many phase-types, a history
+/-- *A long enough past puts the present on the loop* (§4.6.5): with finitely many phase-types, a history
 that has run at least as many transitions as there are types puts its present phase
 on a periodic orbit. A first phase is compatible with this, so long as the history
 has already run deep enough. -/

@@ -3,9 +3,9 @@ message: "If you use these proof checks, please cite them as below."
 title: "The Inversion of Greatness: Lean proof checks"
 authors:
   - name: "Procyon"
-version: "0.3.0"
-date-released: "2026-12-14"
-doi: "10.5281/zenodo.25195441"
+version: "0.3.2"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25458175"
 license: MIT
 repository-code: "https://github.com/thinkmischief/inversion-of-greatness-lean"
 url: "https://inversionofgreatness.org"

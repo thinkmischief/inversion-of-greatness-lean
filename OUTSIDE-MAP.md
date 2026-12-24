@@ -2,7 +2,7 @@
 
 Which results in Chapters 7–12 have a deductive skeleton checked in Lean, what each rests on, and what stays in the manuscript.
 
-`Outside/Modal` and `Outside/NoBeyond` check the 15 spine results at the scope listed below, and `Capstone` combines Pipeline line 9 (Appendix B) with selected outside results using one Reality–Nature identity and coverage package. The fork itself covers *No unconditioned ground*, the *Grounding-Contact Trilemma* and *No Way Possible*. *Isolation is not separation*, *The Missing Clause* and *No Concrete Emergence from Non-Time* are included in `Outside/NoBeyond`; the first and third carry a countermodel for the premise each adds. Tier B is organized by chapter in `Outside/Attributes` (Chapter 11), `Outside/ClassicalGrounds` (Chapter 10) and `Outside/Rivals` (Chapters 7–9). Results left in the manuscript are listed per batch below, with the reason.
+`Outside/Modal` and `Outside/NoBeyond` check the 15 spine results at the scope listed below, and `Capstone` combines Pipeline line 9 (Appendix B) with selected outside results using one Reality–Nature identity and coverage package. The fork itself covers *No unconditioned ground*, the *Grounding-Contact Trilemma* and *No Way Possible*. *Isolation is not separation*, *Recombination can’t supply its own limits* and *No concrete emergence from non-time* are included in `Outside/NoBeyond`; the first and third carry a countermodel for the premise each adds. Tier B is organized by chapter in `Outside/Attributes` (Chapter 11), `Outside/ClassicalGrounds` (Chapter 10) and `Outside/Rivals` (Chapters 7–9). Results left in the manuscript are listed per batch below, with the reason.
 
 ## The finding
 
@@ -23,16 +23,16 @@ Module `Outside/NoBeyond`: one generic theorem, then these as instances.
 | Result | Section | Branches used | Inside results it rests on |
 | --- | --- | --- | --- |
 | *Concrete work incurs the conditions* | §2.4 | 1, 2, 3 | The manuscript draws on Pipeline line 4 and separate criteria for the roles at concrete operations (§2.4.7). Lean supplies the change-token statement as an item-level premise. |
-| *No unconditioned ground* | §2.9 | 2 | Abstracta Fork, Concreteness Fork, Univocity of Existence |
-| *No Unconditioned Essence* (coverage clauses) | §7.2.1 | 2, 3 | Lean locates real items in Nature under the supplied fork. The bearer and explanatory-priority claims remain in the manuscript. |
+| *No unconditioned ground* | §2.9 | 2 | No independent abstract realm, Concreteness Fork, Univocity of Existence |
+| *No unconditioned essence* (coverage clauses) | §7.2.1 | 2, 3 | Lean locates real items in Nature under the supplied fork. The bearer and explanatory-priority claims remain in the manuscript. |
 | *Isolation is not separation* | §7.2.3 | 2 | *What tells things apart is structure*, *Reality is Nature* |
 | *Recombination can’t supply its own limits* | §7.2.5 | 2, 3 | *Grounding requires differentiated terms*, No-Individuating-Surplus Criterion |
-| *No concrete emergence from non-time* | §8.1.2 | 1, plus a formal-or-concrete fork | A state that can’t change can’t start changing, Real Transformation Closure, Change needs time, space, and substance in any physical theory, *Concrete work incurs the conditions* |
+| *No concrete emergence from non-time* | §8.1.2 | 1, plus a formal-or-concrete fork | A state that can’t change can’t start changing, *Every real transformation has order, difference, and bearing*, Change needs time, space, and substance in any physical theory, *Concrete work incurs the conditions* |
 | *Grounding-Contact Trilemma* | §10.4 | 1, 2, 3 | All three spine inputs |
-| *No Outside Selector* (coverage clauses) | §10.4 | 1, 2, 3 | Lean checks the work, coverage, and possibility clauses. The distinction between selecting a subconfiguration and explaining total actuality remains in the manuscript. |
+| *No outside selector* (coverage clauses) | §10.4 | 1, 2, 3 | Lean checks the work, coverage, and possibility clauses. The distinction between selecting a subconfiguration and explaining total actuality remains in the manuscript. |
 | *A god who acts within Nature depends on it* | §11.1 | 1 | *To exist is to occupy time, space, and substance*, *Nature is time, space, and substance* |
-| *No divine addition* | §11.10 | 1, 2, 3 | Actuality, *Necessity entails Possibility*, *Possible means there is a way*, *Reality is Nature*, *No Unconditioned Essence*, *What tells things apart is structure* |
-| *No supernature* | §11.10 | 1, 2, 3 | *No Divine Addition*, *No Outside Selector*, *Nothing never was and never could be* |
+| *No divine addition* | §11.10 | 1, 2, 3 | Actuality, *Whatever is necessary is also possible*, *Possible means there is a way*, *Reality is Nature*, *No unconditioned essence*, *What tells things apart is structure* |
+| *No supernature* | §11.10 | 1, 2, 3 | *No divine addition*, *No outside selector*, *Nothing never was and never could be* |
 | *No Way Possible* | §11.10 | 3 | *Possible means there is a way* |
 | *The contentless God has no referent* (concrete-work case) | §11.10 | 1, 3 | Lean assumes modeled agency is concrete work and rules out a withdrawn agent among the supplied ways. |
 | *The Modal Ontological Reductio* (concrete-work case) | §10.1.1 | 1, 3 | Lean assumes the modeled personal powers are concrete work. Each definition inherits the same withdrawal predicate. |
@@ -50,7 +50,7 @@ Module `Outside/Modal`: a small possible-worlds semantics. Most of the inside ha
 | *Possible change and its conditions are one fact* | §8.2.5 | □P and □(P → Q) give □Q, but □(T ∧ S ∧ Φ) together with □(full ground → change) does not give □(change): a countermodel. This checks the book's own scope claim that no particular change follows. |
 | *Whatever makes possibility vary is necessary* | §7.2.1 | Over a frame where every world sees every world, possibility cannot vary between evaluations; variation needs a restricted frame. Links to the inside half's `oneRange`. |
 | *Restriction adds nothing* | §7.3.1 | A modal base that selects a subset of genuine alternatives introduces no alternative outside the domain. |
-| *The Modal Trilemma* | §7.2.1 | Exhaustive three-way modal classification, from *Every claim is possible or not*. |
+| *The Modal Trilemma* | §7.2.1 | Exhaustive three-way modal classification, from *Reality either has the capacity for something, or it doesn’t*. |
 
 ## Tier B: chapter instances
 
@@ -58,7 +58,7 @@ These follow the same fork. Each adds only its own per-branch premises: why each
 
 - **Chapter 11 attributes (24 disjunctions):** *Unboundedness requires a dimension* (Infinity), *Maximizing leaves no bearer* (Perfection), *Timeless or Everlasting* (Eternity), *The Creation Trilemma* and *The Eternal-Truths Dilemma* (Omnipotence), *The Creator-Relation Trilemma* (Causality), *The Decree Trilemma* (Sovereignty), *The Present Trilemma* (Presence), *The Immanence Dilemma* (Relatability), *Omniscience is reflexive*, *The Discriminating-Content Burden* (Simplicity), *The Predicate-Content Dilemma*.
 - **Chapter 10 classical grounds:** *Three concessions for active power*, *No Third Option Between Contrastive and Empty*, *Subsistence is Nature's too*, *One unchanging act discriminates nothing*, *A beginning needs what it would begin*, *The Sustenance Fork*, *The Divine Causation Trilemma*, *The Creation Fork*, *The Three Grounds Trilemma*, *No corner is empty of structure*.
-- **Chapter 7–9 rivals:** *The Bearer Problem* and *No Exit for the Powers Base* (dispositionalism), *Concrete Relata, Non-Concrete Seam*, *Being, Not Concreteness*, *Abstraction lands on its base*, *The form runs downstream*, *Resumption requires a bearer*, *Conditions on There Being a Mind* (the Idealist Inversion), *The substrate must differentiate too*.
+- **Chapter 7–9 rivals:** *Dispositionalism rests necessary possibility on an absence, not a power* and *No exit for the powers base* (dispositionalism), *Lewis’s worlds are concrete, but what relates them is not*, *Existing necessarily isn’t being instantiated everywhere*, *Abstraction lands on its base*, *A Form takes its content from what it was meant to explain*, *Resumption requires a bearer*, *Conditions on There Being a Mind* (the Idealist Inversion), *The substrate must differentiate too*.
 
 ## Tier B, Chapter 11: what went in and what stayed out (2026-11-21)
 
@@ -76,9 +76,9 @@ Left in the manuscript: *The Sustenance Fork* (necessary sustaining gives up thi
 
 ## Tier B, Chapters 7–9: what went in and what stayed out (2026-11-21)
 
-In `Outside/Rivals`: *No Exit for the Powers Base*, *The form runs downstream*, *Conditions on There Being a Mind* and *The substrate must differentiate too*. None needs any axiom. In the substrate result Lean shows the substrate is temporal in both modes of producing, matching the box: only the temporality of the constituting relation itself stays open.
+In `Outside/Rivals`: *No exit for the powers base*, *A Form takes its content from what it was meant to explain*, *Conditions on There Being a Mind* and *The substrate must differentiate too*. None needs any axiom. In the substrate result Lean shows the substrate is temporal in both modes of producing, matching the box: only the temporality of the constituting relation itself stays open.
 
-Left in the manuscript: *The Bearer Problem* (deny □◇C, or rest the deepest modal fact on an absence) and *Being, Not Concreteness* (the residue survives unless modal collapse) end in a choice of commitments; *Concrete Relata, Non-Concrete Seam* calls itself diagnostic; *Resumption requires a bearer* is one premise and its consequence; *Abstraction lands on its base* would restate its premises as its conclusion.
+Left in the manuscript: *Dispositionalism rests necessary possibility on an absence, not a power* (deny □◇C, or rest the deepest modal fact on an absence) and *Existing necessarily isn’t being instantiated everywhere* (the residue survives unless modal collapse) end in a choice of commitments; *Lewis’s worlds are concrete, but what relates them is not* calls itself diagnostic; *Resumption requires a bearer* is one premise and its consequence; *Abstraction lands on its base* would restate its premises as its conclusion.
 
 ## Out of Lean: argument from evidence or judgment
 

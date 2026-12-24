@@ -87,7 +87,7 @@ theorem discriminatingContentBurden {distinction : Item}
 /-- *The Predicate-Content Dilemma* (§11.10). If something answers to
 the divine predicates, the subject has a determinate way to be, and every
 such way lies within Nature. If nothing answers, the subject is not
-possible. No premise beyond *No Divine Addition*'s is needed. -/
+possible. No premise beyond *No divine addition*'s is needed. -/
 theorem predicateContentDilemma (subject : Item) :
     ((∃ way, modality.wayOf subject way) ∧
         ∀ way, modality.wayOf subject way → WithinNature coverage way) ∨
@@ -150,7 +150,7 @@ theorem omniscienceIsReflexive {Truth : Type x} (isTrue knows : Truth → Prop)
 
 /-- *The Present Trilemma* (§11.8.1). Present in some places only is not
 everywhere; present everywhere is present at positions, which is
-spatiality at that presence (Relational Distinctness); present nowhere
+spatiality at that presence (*Space is relational distinctness*); present nowhere
 is no longer presence. No branch yields a God everywhere and outside
 space. -/
 theorem presentTrilemma {god : Item}

@@ -61,7 +61,7 @@ example :
       holdsAtTrue true ∧ ¬ Necessary holdsAtTrue := by
   exact ⟨fun _ holds => holds, rfl, fun everywhere => Bool.noConfusion (everywhere false)⟩
 
-/-! ## Ground-Candidate Partition (§3.6) -/
+/-! ## *A ground has each condition, stands in for it, or lacks it* (§3.6) -/
 
 /-- A candidate's answer for one condition: it (a) formally instantiates it, (b) claims
 to realize its grounding function without formal instantiation, or (c) claims to
@@ -95,7 +95,7 @@ instance (profile : Profile) : Decidable (HornTwo profile) := by
 instance (profile : Profile) : Decidable (HornThree profile) := by
   unfold HornThree; infer_instance
 
-/-- *Ground-Candidate Partition* (§3.6): each of the twenty-seven profiles lands in
+/-- *A ground has each condition, stands in for it, or lacks it* (§3.6): each of the twenty-seven profiles lands in
 exactly one horn, so there is no fourth. Checked profile by profile. -/
 theorem groundCandidatePartition : ∀ profile : Profile,
     (HornOne profile ∧ ¬ HornTwo profile ∧ ¬ HornThree profile) ∨

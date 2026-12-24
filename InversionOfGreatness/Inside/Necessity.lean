@@ -103,7 +103,7 @@ theorem threeConditionsNecessary
 
 /-- The reflective route's premises (§§2.4.1–2.4.5). The predicates
 describe what Reality's standing capacity provides at an evaluation.
-The first bridge packages Capacity Constitution together with the
+The first bridge packages *Capacity is the structure that allows a change* together with the
 application of the limb criteria to the reflective witness. The
 bilateral defense of that bridge remains in the manuscript.
 -/
@@ -128,7 +128,7 @@ structure ReflectiveRoute (Evaluation : Type u) (actualChange canChange : Prop)
 
 /-- Line 10. Under every evaluation, really possible change requires
 all three conditions. The spatial limb passes through Attention Crosses a
-Real Separation before applying Relational Distinctness. -/
+Real Separation before applying *Space is relational distinctness*. -/
 theorem changeRequiresThreeConditionsFromReflection
     (capacity : Content → Prop)
     (possibleAt : Evaluation → Content → Prop)
@@ -169,7 +169,7 @@ theorem threeConditionsNecessaryFromReflection
 /-- The movement route's premises (§2.4.6, *From Movement*). The witness
 is actual displacement. A displacement occupies a before and an after,
 crosses an interval between positions, and is undergone by what persists
-across it; by Capacity Constitution the capacity for movement consists in
+across it; by *Capacity is the structure that allows a change*, the capacity for movement consists in
 structure that provides that order, interval and persistence
 (*Containment*). The crossable separation comes from the displacement
 itself, so this route needs neither Attention Crosses a Real Separation nor the

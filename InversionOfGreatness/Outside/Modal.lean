@@ -106,7 +106,7 @@ theorem noTransferWithoutSymmetry :
   · intro necessary
     exact absurd (necessary false (Or.inl rfl)) (by decide)
 
-/-! ## Constitutive Grounding Non-Propagation (§8.2.5) -/
+/-! ## *Possible change and its conditions are one fact* (§8.2.5) -/
 
 /-- Distribution: a necessary full ground with a necessary sufficiency
 conditional gives a necessary result. -/
@@ -165,7 +165,7 @@ consists in the standing structure that permits it (*Capacity
 Constitution*, §2.4); so a history with no change has no capacity for
 change. The scope is a whole history: a local lull keeps its capacity,
 since change goes on elsewhere and the structure stands. Step 2 rests on
-Capacity Constitution applied at each evaluation: the capacity assessed
+*Capacity is the structure that allows a change* applied at each evaluation: the capacity assessed
 there consists in the structure there, which is the content of line 10.
 The route is therefore line 11 unfolded (lines 9 and 10 with the frozen-
 world step), not a shorter or independent route (GPT-6 review, 2026-11-27). -/

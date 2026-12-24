@@ -9,8 +9,8 @@ substrate. Each uses `Closed` from `Outside/Attributes` or the
 item-level conditions from `Outside/NoBeyond`, and adds only its own
 per-branch premises.
 
-Left in the manuscript (see `OUTSIDE-MAP.md`): *The Bearer Problem* and
-*Being, Not Concreteness* end in a choice of commitments; *Concrete
+Left in the manuscript (see `OUTSIDE-MAP.md`): *Dispositionalism rests necessary possibility on an absence, not a power* and
+*Existing necessarily isn’t being instantiated everywhere* end in a choice of commitments; *Concrete
 Relata, Non-Concrete Seam* is diagnostic; *Resumption requires a bearer*
 is one premise and its consequence; *Abstraction lands on its base*
 would restate its premises as its conclusion.
@@ -27,7 +27,7 @@ variable {Whole : Type u} {Field : Type v} {Item : Type w}
   (coverage : RealityNatureCoverage Whole Field Item nature reality jointComplex)
   (modality : CandidateModality Item coverage.real) (conditions : ConditionsAtItems Item)
 
-/-- *No Exit for the Powers Base* (§7.2.2). A base offered to ground
+/-- *No exit for the powers base* (§7.2.2). A base offered to ground
 change-realizers is functionally equivalent to the conditions, grounds
 by concrete work, or grounds without it. Equivalence is the triad under
 another description. A manifestation is a becoming, which is concrete
@@ -68,8 +68,8 @@ theorem formRunsDownstream {relation : Item}
 
 /-- *Conditions on There Being a Mind* (§9.5). A mind that grounds an
 experienced world has that experience as its state, encodes it, or keeps
-it in being. By the Encoding Dilemma the first two instantiate T, S and
-Φ; keeping a distinct experience in being is concrete work. -/
+it in being. By *Whatever grounds an experience has its structure, encodes it, or sustains another*,
+the first two instantiate T, S and Φ; keeping a distinct experience in being is concrete work. -/
 theorem conditionsOnThereBeingAMind {mind : Item} (grounds state encodes sustains : Prop)
     (threeRoles : grounds → state ∨ encodes ∨ sustains)
     (stateRealizerInstantiation : state →
@@ -89,8 +89,8 @@ theorem conditionsOnThereBeingAMind {mind : Item} (grounds state encodes sustain
 produces a concrete alter differentiates it from others. If the
 producing is a happening, the §3.1.2 result (a state that can’t change can’t start
 changing) makes the substrate
-temporal; if it is timeless constitution, the Encoding Dilemma places
-T, S and Φ at the substrate hosting the alter's live states. Either way
+temporal; if it is timeless constitution,
+*Whatever grounds an experience has its structure, encodes it, or sustains another* places T, S and Φ at the substrate hosting the alter's live states. Either way
 the substrate is differentiated and temporal; only the temporality of
 the constituting relation itself stays open. -/
 theorem substrateMustDifferentiate {substrate : Item}
