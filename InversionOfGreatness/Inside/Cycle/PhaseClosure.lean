@@ -1,4 +1,7 @@
 import Mathlib.Data.Fintype.Card
+import Mathlib.Data.Nat.Factorial.Basic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
 
 /-!
 # *Finitely many phases, each with one successor, make a loop*
@@ -354,29 +357,85 @@ theorem occupiedPastChain (next : Phase → Phase) (occupied : Phase → Prop)
   refine ⟨fun n => (chain n).1, rfl, fun n => (chain n).2, fun n => ?_⟩
   exact (Classical.choose_spec (hasPredecessor (chain n).1 (chain n).2)).2
 
+/-- What came just before a contraction (§4.6.5, proof of *The present expansion ends
+as earlier ones did*). Contraction leads into the bounce, and the bounce leads into
+expansion, so only an expansion can lead into contraction. With an occupied phase just
+before each occupied phase, an actual contraction gives an actual expansion that turned.
+The turnaround is derived here, where `contractionDominanceFromEarlierTurnaround` takes
+it as an input. -/
+theorem expansionTurnedBeforeContraction
+    (next : Phase → Phase) (occupied : Phase → Prop)
+    (contractionDominant bounceBoundary expansionDominant : Phase)
+    (threeTypes : ∀ phase, phase = contractionDominant ∨ phase = bounceBoundary ∨
+      phase = expansionDominant)
+    (contractionDominanceNeBounce : contractionDominant ≠ bounceBoundary)
+    (contractionDominanceNeExpansion : contractionDominant ≠ expansionDominant)
+    (contractionDominanceToBounce : next contractionDominant = bounceBoundary)
+    (bounceToExpansionDominance : next bounceBoundary = expansionDominant)
+    (hasPredecessor : ∀ phase, occupied phase →
+      ∃ earlier, occupied earlier ∧ next earlier = phase)
+    (contractionOccupied : occupied contractionDominant) :
+    occupied expansionDominant ∧ next expansionDominant = contractionDominant := by
+  obtain ⟨earlier, earlierOccupied, leadsIntoContraction⟩ :=
+    hasPredecessor contractionDominant contractionOccupied
+  rcases threeTypes earlier with isContraction | isBounce | isExpansion
+  · rw [isContraction, contractionDominanceToBounce] at leadsIntoContraction
+    exact absurd leadsIntoContraction.symm contractionDominanceNeBounce
+  · rw [isBounce, bounceToExpansionDominance] at leadsIntoContraction
+    exact absurd leadsIntoContraction.symm contractionDominanceNeExpansion
+  · rw [isExpansion] at earlierOccupied leadsIntoContraction
+    exact ⟨earlierOccupied, leadsIntoContraction⟩
+
+private inductive ThreePhase where
+  | contractionDominant | bounceBoundary | expansionDominant
+
+private def expansionStays : ThreePhase → ThreePhase
+  | .contractionDominant => .bounceBoundary
+  | .bounceBoundary => .expansionDominant
+  | .expansionDominant => .expansionDominant
+
+-- Why an actual contraction is an input: if only expansion were ever occupied, each
+-- expansion could follow another. Both restoration edges and the predecessor condition
+-- would hold, and expansion would never turn.
+example :
+    expansionStays .contractionDominant = .bounceBoundary ∧
+    expansionStays .bounceBoundary = .expansionDominant ∧
+    (∀ phase, phase = ThreePhase.expansionDominant →
+      ∃ earlier, earlier = ThreePhase.expansionDominant ∧ expansionStays earlier = phase) ∧
+    expansionStays .expansionDominant ≠ .contractionDominant := by
+  refine ⟨rfl, rfl, ?_, ?_⟩
+  · intro phase isExpansion
+    exact ⟨.expansionDominant, rfl, isExpansion.symm⟩
+  · intro equal
+    cases equal
+
 /-- *The universe cycles* (§4.6.5), on the earlier-turnaround route, joined into one
 statement. Inputs, each argued for in the book (see PREMISES.md): `threeTypes`,
 every phase type is contraction dominance, the bounce, or expansion dominance
-(*Every state of the whole is expanding, contracting, or bouncing*); `sameTurnaroundConditions` and `earlierTurnaround`, the
-earlier expansion has the present expansion's type and turned into contraction
-(*Every squeeze ends in the same packed state*; *The present expansion ends as earlier ones did*); the two
-restoration edges (§4.6, where compression ends); `hasPredecessor` (*No Past-Eternal
-Phase*); and `presentOccupied`, the present phase is actual.
+(*Every state of the whole is expanding, contracting, or bouncing*), and contraction is distinct
+from the other two; the two restoration edges (§4.6, where compression ends); `hasPredecessor`
+(*No past-eternal phase*); `contractionOccupied`, a contraction came before the bounce (*A
+contraction came before the bounce*); and `presentOccupied`, the present phase is actual.
+
+That an earlier expansion turned is derived (`expansionTurnedBeforeContraction`). That every
+expansion has the same successor isn't: it is built into `threeTypes` and `next`, which give
+expansion one type with one successor (*Every squeeze ends in the same packed state*).
 
 Conclusions: the cycle never began (an unlimited chain of occupied phases leads to
 the present); it never ends (from the present, the bounce returns after any number
 of steps); and the order bounce, expansion, contraction repeats without end. -/
 theorem theUniverseCycles
     (next : Phase → Phase) (occupied : Phase → Prop)
-    (contractionDominant bounceBoundary expansionDominant earlierExpansion : Phase)
+    (contractionDominant bounceBoundary expansionDominant : Phase)
     (threeTypes : ∀ phase, phase = contractionDominant ∨ phase = bounceBoundary ∨
       phase = expansionDominant)
-    (sameTurnaroundConditions : earlierExpansion = expansionDominant)
-    (earlierTurnaround : next earlierExpansion = contractionDominant)
+    (contractionDominanceNeBounce : contractionDominant ≠ bounceBoundary)
+    (contractionDominanceNeExpansion : contractionDominant ≠ expansionDominant)
     (contractionDominanceToBounce : next contractionDominant = bounceBoundary)
     (bounceToExpansionDominance : next bounceBoundary = expansionDominant)
     (hasPredecessor : ∀ phase, occupied phase →
       ∃ earlier, occupied earlier ∧ next earlier = phase)
+    (contractionOccupied : occupied contractionDominant)
     (present : Phase) (presentOccupied : occupied present) :
     (∃ past : Nat → Phase, past 0 = present ∧ (∀ n, occupied (past n)) ∧
       ∀ n, next (past (n + 1)) = past n) ∧
@@ -385,11 +444,12 @@ theorem theUniverseCycles
       phaseAfter next bounceBoundary (3 * rounds + 1) = expansionDominant ∧
       phaseAfter next bounceBoundary (3 * rounds + 2) = contractionDominant) := by
   have expansionTurns : next expansionDominant = contractionDominant :=
-    contractionDominanceFromEarlierTurnaround next earlierExpansion expansionDominant
-      contractionDominant sameTurnaroundConditions earlierTurnaround
-  have order := periodicDominanceOrderFromEarlierTurnaround next earlierExpansion
-    expansionDominant contractionDominant bounceBoundary sameTurnaroundConditions
-    earlierTurnaround contractionDominanceToBounce bounceToExpansionDominance
+    (expansionTurnedBeforeContraction next occupied contractionDominant bounceBoundary
+      expansionDominant threeTypes contractionDominanceNeBounce contractionDominanceNeExpansion
+      contractionDominanceToBounce bounceToExpansionDominance hasPredecessor
+      contractionOccupied).2
+  have order := periodicDominanceOrder next contractionDominant bounceBoundary
+    expansionDominant contractionDominanceToBounce bounceToExpansionDominance expansionTurns
   have reachesBounce : ∃ lead, phaseAfter next present lead = bounceBoundary := by
     rcases threeTypes present with isContraction | isBounce | isExpansion
     · refine ⟨1, ?_⟩
@@ -448,8 +508,54 @@ theorem finitePastDepthRecurrence [Fintype Phase] (next : Phase → Phase) (star
 #print axioms finitePastDepthRecurrence
 
 #print axioms occupiedPastChain
+#print axioms expansionTurnedBeforeContraction
 #print axioms theUniverseCycles
 
+/-- *A history endless both ways simply repeats* (§4.6.5): a history indexed by all the
+integers, on finitely many phases with one successor each, has one positive period that
+holds at every index, before and after. -/
+theorem historyRepeatsBothWays [Fintype Phase] (next : Phase → Phase)
+    (p : ℤ → Phase) (steps : ∀ n, p (n + 1) = next (p n)) :
+    ∃ m : ℤ, 0 < m ∧ ∀ n, p (n + m) = p n := by
+  -- a repeat propagates forward
+  have fwd : ∀ (a b : ℤ), p a = p b → ∀ k : ℕ, p (a + k) = p (b + k) := by
+    intro a b h k
+    induction k with
+    | zero => simpa using h
+    | succ k ih =>
+      have e1 : a + ((k + 1 : ℕ) : ℤ) = (a + k) + 1 := by push_cast; ring
+      have e2 : b + ((k + 1 : ℕ) : ℤ) = (b + k) + 1 := by push_cast; ring
+      rw [e1, e2, steps, steps, ih]
+  -- below every n there is a repeat with gap at most card; use the factorial of card
+  refine ⟨((Fintype.card Phase).factorial : ℤ), by exact_mod_cast Nat.factorial_pos _, ?_⟩
+  intro n
+  let c := Fintype.card Phase
+  obtain ⟨i, j, ne, same⟩ := Fintype.exists_ne_map_eq_of_card_lt
+    (fun i : Fin (c + 1) => p (n - c + i.val)) (by simp [c])
+  have key : ∀ i j : ℕ, i < j → j ≤ c → p (n - c + i) = p (n - c + j) →
+      p (n + (c.factorial : ℤ)) = p n := by
+    intro i j lt le h
+    have per : ∀ m : ℕ, p (n + ((m * (j - i) : ℕ) : ℤ)) = p n := by
+      intro m
+      induction m with
+      | zero => simp
+      | succ m ih =>
+        have h1 := fwd _ _ h (c - i + m * (j - i))
+        have e1 : n - (c:ℤ) + i + ((c - i + m * (j - i) : ℕ) : ℤ) = n + ((m * (j - i) : ℕ) : ℤ) := by
+          push_cast [Nat.cast_sub (show i ≤ c by omega)]; ring
+        have e2 : n - (c:ℤ) + j + ((c - i + m * (j - i) : ℕ) : ℤ)
+            = n + (((m + 1) * (j - i) : ℕ) : ℤ) := by
+          push_cast [Nat.cast_sub (show i ≤ c by omega), Nat.cast_sub lt.le]; ring
+        rw [e1, e2] at h1
+        rw [← h1, ih]
+    obtain ⟨m, hm⟩ := Nat.dvd_factorial (show 0 < j - i by omega) (show j - i ≤ c by omega)
+    have := per m
+    rwa [show m * (j - i) = c.factorial by rw [hm, Nat.mul_comm]] at this
+  rcases Nat.lt_or_gt_of_ne (fun e => ne (Fin.ext e)) with lt | gt
+  · exact key i.val j.val lt (by have := j.isLt; omega) same
+  · exact key j.val i.val gt (by have := i.isLt; omega) same.symm
+
+#print axioms historyRepeatsBothWays
 #print axioms finitePhaseReturnFromInfinitePast
 #print axioms pastChainFromPredecessors
 #print axioms finitePhaseReturnFromPredecessors

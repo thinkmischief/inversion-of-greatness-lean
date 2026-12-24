@@ -1,9 +1,9 @@
 import InversionOfGreatness.Basic
 
 /-!
-# Reality–Nature identity (Pipeline lines 6 and 8)
+# Reality–Nature identity (Pipeline lines 13 and 15)
 
-Line 6's realizer reading (§2.6.10) and the coverage, individuation
+Line 13's realizer reading (§2.6.10) and the coverage, individuation
 and no-surplus steps of §2.8.3. The two wholes are independently
 supplied, and the manuscript's defenses of the coverage inputs stay
 outside the proof.
@@ -13,10 +13,10 @@ namespace InversionOfGreatness
 
 universe u v w
 
-/-- Line 12's stronger reading (§2.6.10). The domain is concrete
+/-- Line 13's stronger reading (§2.6.10). The domain is concrete
 change-realizers and the predicates track the three conditions at work
 in the same realizer. The operative-work principle and the three pivots
-are supplied as hypotheses. This reading is separate from line 13. -/
+are supplied as hypotheses. This reading is separate from line 15. -/
 theorem conditionsMutuallyImplicateInRealizers
     {Realizer : Type u}
     (temporalWork spatialWork substantialWork : Realizer → Prop)
@@ -44,9 +44,9 @@ def NatureContents {Item : Type w}
     (fieldContent articulation abstraction : Item → Prop) (item : Item) : Prop :=
   fieldContent item ∨ articulation item ∨ abstraction item
 
-/-- The coverage inputs to line 13 (§2.8.3). The two wholes are independently
+/-- The coverage inputs to line 15 (§2.8.3). The two wholes are independently
 supplied. `jointComplex` designates the joint T/S/Φ structure from the
-structure-wide reading of line 12. The three profile predicates below
+structure-wide reading of line 13. The three profile predicates below
 refer to that complex, its determinate articulations and abstractions.
 The manuscript's defenses of these inputs remain outside this proof. -/
 structure RealityNatureCoverage (Whole : Type u) (Field : Type v) (Item : Type w)
@@ -59,7 +59,7 @@ structure RealityNatureCoverage (Whole : Type u) (Field : Type v) (Item : Type w
   abstractum : Item → Prop
   articulation : Item → Prop
   abstraction : Item → Prop
-  -- Line 12's structure-wide reading (§1.4.4, §2.6.10).
+  -- Line 13's structure-wide reading (§1.4.4, §2.6.10).
   natureNamesJointComplex : fieldOf nature = jointComplex
   -- Premise 6a's totality reading.
   natureTotality :
@@ -74,7 +74,7 @@ structure RealityNatureCoverage (Whole : Type u) (Field : Type v) (Item : Type w
   concreteNonAddition : ∀ item, concreteOccupant item → articulation item
   abstractaFork : ∀ item, abstractum item → abstraction item
 
-/-- Coverage plus the individuation inputs to line 13. -/
+/-- Coverage plus the individuation inputs to line 15. -/
 structure RealityNaturePremises (Whole : Type u) (Field : Type v) (Item : Type w)
     (nature reality : Whole) (jointComplex : Field)
     extends RealityNatureCoverage Whole Field Item nature reality jointComplex where
@@ -111,7 +111,7 @@ theorem maximalWholesWithNoSurplusAreOne
   exact noPositiveDifference (distinctWholesHavePositiveDifference
     leftIsMaximal rightIsMaximal distinct)
 
-/-- Line 13's exhaustion step. Both directions are checked. -/
+/-- Line 15's exhaustion step. Both directions are checked. -/
 theorem realityAndNatureHaveSameContents
     {Whole : Type u} {Field : Type v} {Item : Type w}
     {nature reality : Whole} {jointComplex : Field}
@@ -190,7 +190,7 @@ theorem natureIsMaximalFromCoverage
   have inReality := (coverage.realityIsWhole item).mpr realItem
   exact (realityAndNatureHaveSameContents coverage item).mpr inReality
 
-/-- Line 13 via the same structural inclusion relation. Coverage gives
+/-- Line 15 via the same structural inclusion relation. Coverage gives
 both directions of content inclusion specifically for Nature and Reality,
 so their identity needs only the inclusion bridge and antisymmetry in
 addition to coverage. Maximality of either whole is not a hypothesis. -/
@@ -255,7 +255,7 @@ theorem mutualProfileInclusionIdentifiesRealityAndNature
     premises.natureIsMaximal premises.realityIsMaximal
     premises.distinctMaximalWholesHavePositiveDifference noPositiveDifference
 
-/-- Line 13. Coverage supplies mutual profile inclusion. The book's
+/-- Line 15. Coverage supplies mutual profile inclusion. The book's
 individuation premises give equality of the maximal wholes. -/
 theorem realityIsNature
     {Whole : Type u} {Field : Type v} {Item : Type w}

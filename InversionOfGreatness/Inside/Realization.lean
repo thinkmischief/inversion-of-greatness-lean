@@ -15,6 +15,11 @@ is a model of `T`, which is to instantiate the elements and preserve the conditi
 that define `M`. That input is where the book's argument does its work; the
 transfer itself is then Mathlib's soundness of semantic consequence.
 
+The book lets `M` be a mathematical profile of any kind.
+`realizationCarriesTheoremsAnyProfile` proves the transfer at that scope, with `M` and
+`Q` as any conditions on structures. The first-order version is the case where Mathlib
+states the consequence.
+
 Real possibility is read over the one range (§2.1.4): a claim is possible when
 it holds at some real evaluation, from whichever evaluation it is assessed.
 
@@ -31,7 +36,18 @@ universe u v w x y
 variable {L : Language.{u, v}} {T : L.Theory} {φ : L.Sentence}
 variable {Evaluation : Type x} {Config : Type y}
 
-/-- *Whatever realizes a structure carries its theorems* (§3.5):
+/-- *Whatever realizes a structure carries its theorems* (§3.5), for a profile of any
+kind: `M` and `Q` are any conditions on structures, first-order or not, and every
+structure meeting `M` meets `Q`. -/
+theorem realizationCarriesTheoremsAnyProfile {Shape : Type w}
+    (M Q : Shape → Prop) (entails : ∀ shape, M shape → Q shape)
+    (structureOf : Config → Shape) (realizes : Evaluation → Config → Prop)
+    (realizingIsModeling : ∀ evaluation config,
+      realizes evaluation config → M (structureOf config)) :
+    Necessary (fun evaluation => ∀ config, realizes evaluation config → Q (structureOf config)) :=
+  fun evaluation config realized => entails _ (realizingIsModeling evaluation config realized)
+
+/-- *Whatever realizes a structure carries its theorems* (§3.5), first-order profiles:
 `M ⊨ Q ⟹ □∀x (Realizes(x, M) → Q(x))`. -/
 theorem realizationCarriesTheorems
     (entails : T ⊨ᵇ φ)
@@ -93,6 +109,7 @@ example :
   obtain ⟨_, atFalse⟩ := everywhere false
   exact Bool.noConfusion atFalse
 
+#print axioms realizationCarriesTheoremsAnyProfile
 #print axioms realizationCarriesTheorems
 #print axioms actualRealizationCarriesTheorems
 #print axioms physicsCannotVaryApartFromInvariants

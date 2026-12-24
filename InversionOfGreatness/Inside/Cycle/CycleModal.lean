@@ -4,7 +4,7 @@ import InversionOfGreatness.Inside.Cycle.PhaseClosure
 /-!
 # The cycle is actual and necessarily possible
 
-The spine's line 27 (§4.6.5): the universe cycles, and because the cycle is
+Line 26 of Line by Line (§4.6.5): the universe cycles, and because the cycle is
 actual, its possibility is necessary. `theUniverseCycles` proves the cycle's
 structure from its named inputs; possibility is read over the one range
 (`PossiblyHolds`, §2.1.4), so whatever holds at the actual evaluation is possible
@@ -31,7 +31,7 @@ def CycleConclusion (next : Phase → Phase) (occupied : Phase → Prop)
       phaseAfter next bounceBoundary (3 * rounds + 1) = expansionDominant ∧
       phaseAfter next bounceBoundary (3 * rounds + 2) = contractionDominant)
 
-/-- *The universe cycles*, with its modal standing (§4.6.5; spine line 27): the cycle
+/-- *The universe cycles*, with its modal standing (§4.6.5; Line by Line, line 26): the cycle
 is actual, and its possibility is necessary. Inputs are those of
 `theUniverseCycles`, plus `actualIsTheCycle`: the actual evaluation's history is
 the phase history those inputs describe, so its proved conclusion is the cycle
@@ -39,24 +39,25 @@ holding there. -/
 theorem theCycleIsNecessarilyPossible {Evaluation : Type v}
     (Cycles : Evaluation → Prop) (actualEvaluation : Evaluation)
     (next : Phase → Phase) (occupied : Phase → Prop)
-    (contractionDominant bounceBoundary expansionDominant earlierExpansion : Phase)
+    (contractionDominant bounceBoundary expansionDominant : Phase)
     (threeTypes : ∀ phase, phase = contractionDominant ∨ phase = bounceBoundary ∨
       phase = expansionDominant)
-    (sameTurnaroundConditions : earlierExpansion = expansionDominant)
-    (earlierTurnaround : next earlierExpansion = contractionDominant)
+    (contractionDominanceNeBounce : contractionDominant ≠ bounceBoundary)
+    (contractionDominanceNeExpansion : contractionDominant ≠ expansionDominant)
     (contractionDominanceToBounce : next contractionDominant = bounceBoundary)
     (bounceToExpansionDominance : next bounceBoundary = expansionDominant)
     (hasPredecessor : ∀ phase, occupied phase →
       ∃ earlier, occupied earlier ∧ next earlier = phase)
+    (contractionOccupied : occupied contractionDominant)
     (present : Phase) (presentOccupied : occupied present)
     (actualIsTheCycle : CycleConclusion next occupied contractionDominant bounceBoundary
       expansionDominant present → Cycles actualEvaluation) :
     Cycles actualEvaluation ∧ Necessary (fun _ : Evaluation => PossiblyHolds Cycles) := by
   have cycles : Cycles actualEvaluation :=
     actualIsTheCycle (theUniverseCycles next occupied contractionDominant bounceBoundary
-      expansionDominant earlierExpansion threeTypes sameTurnaroundConditions
-      earlierTurnaround contractionDominanceToBounce bounceToExpansionDominance
-      hasPredecessor present presentOccupied)
+      expansionDominant threeTypes contractionDominanceNeBounce contractionDominanceNeExpansion
+      contractionDominanceToBounce bounceToExpansionDominance hasPredecessor
+      contractionOccupied present presentOccupied)
   exact ⟨cycles, fun _ => ⟨actualEvaluation, cycles⟩⟩
 
 /-- The limit the spine states as “□Cycle isn't claimed”: necessary possibility

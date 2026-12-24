@@ -2,10 +2,10 @@ import InversionOfGreatness.Inside.Necessity
 import InversionOfGreatness.Inside.Identity
 
 /-!
-# The whole line (Pipeline line 9)
+# The whole line (Pipeline line 16)
 
-Conjoins the identity (line 8) with the necessity of the three
-conditions (line 5). This is the inside half's conclusion and the
+Conjoins the identity (line 15) with the necessity of the three
+conditions (line 12). This is the inside half's conclusion and the
 first input to the book's capstone theorem.
 -/
 
@@ -15,7 +15,7 @@ universe u v w x
 
 variable {Evaluation : Type u} {Content : Type v}
 
-/-- Line 14 combines line 13 and the checked reflective proof of line 11. -/
+/-- Line 16 combines line 15 and the checked reflective proof of line 12. -/
 theorem natureIsNecessaryFromReflection
     {Whole : Type u} {Field : Type v} {Item : Type w}
     {nature reality : Whole} {jointComplex : Field}
@@ -36,7 +36,7 @@ theorem natureIsNecessaryFromReflection
       actualEvaluation change actualChange witness actualityImpliesPossibility
       temporality spatiality substantiality route⟩
 
-/-- Line 14 with evaluation-invariance derived from the single
+/-- Line 16 with evaluation-invariance derived from the single
 complete range rather than supplied as a separate hypothesis. -/
 theorem natureIsNecessaryFromOneRange
     {Whole : Type u} {Field : Type v} {Item : Type w} {Range : Type x}
@@ -59,7 +59,7 @@ theorem natureIsNecessaryFromOneRange
     actualEvaluation change actualChange witness actualityImpliesPossibility
     temporality spatiality substantiality route
 
-/-- Line 14 from one range, with line 11 supplied by either route: the
+/-- Line 16 from one range, with line 12 supplied by either route: the
 reflective route or *From Movement* (§2.4.6). -/
 theorem natureIsNecessaryByEitherRoute
     {Whole : Type u} {Field : Type v} {Item : Type w} {Range : Type x}

@@ -456,6 +456,20 @@ example : ∃ (capacity nonTime : Bool → Prop) (recoversFrom : Bool → Bool �
   intro base isNonTime hasCapacity
   exact Bool.noConfusion (isNonTime.symm.trans hasCapacity)
 
+/-- *No Way Possible* (§11.10). To be possible is to have a determinate way to be, and
+every such way presupposes at least distinction. A God whose existence presupposes none
+of those conditions has no way to be, so that God is not possible. -/
+theorem noWayPossible {Candidate : Type w} {Way : Type x}
+    (possible : Candidate → Prop) (wayOf : Candidate → Way → Prop)
+    (possibleMeansAWay : ∀ candidate, possible candidate ↔ ∃ way, wayOf candidate way)
+    (presupposes : Candidate → Prop)
+    (everyWayPresupposes : ∀ candidate way, wayOf candidate way → presupposes candidate)
+    (god : Candidate) (godPresupposesNone : ¬ presupposes god) : ¬ possible god :=
+  fun isPossible =>
+    let ⟨way, isWay⟩ := (possibleMeansAWay god).mp isPossible
+    godPresupposesNone (everyWayPresupposes god way isWay)
+
+#print axioms noWayPossible
 #print axioms realIsWithinNature
 #print axioms nothingRealBeyondNature
 #print axioms possibleCandidatesLieWithinNature

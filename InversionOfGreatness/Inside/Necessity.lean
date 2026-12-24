@@ -1,12 +1,12 @@
 import InversionOfGreatness.Basic
 
 /-!
-# Necessity of the three conditions (S5 Bottleneck, Pipeline lines 1–5)
+# Necessity of the three conditions (S5 Bottleneck, Pipeline lines 8–12)
 
 From No Beyond and the one assessed range to the necessity of
 T, S and Φ (§§1.1–1.2, §2.1, §2.2, §§2.4.1–2.4.5). The actual change
 witness and actuality-to-possibility are explicit hypotheses. The
-reflective route derives Pipeline line 4 from its separately stated premises.
+reflective route derives Pipeline line 11 from its separately stated premises.
 The movement route (§2.4.6) reaches the same conclusion from actual
 displacement, without Attention Crosses a Real Separation, and either route
 suffices.
@@ -20,7 +20,7 @@ universe u v w x
 
 variable {Evaluation : Type u} {Content : Type v}
 
-/-- Line 1 (§1.1). Structural belonging to Reality is the criterion
+/-- Lines 1–2 (§1.1). Structural belonging to Reality is the criterion
 for being real. This excludes real content exterior to Reality. -/
 theorem noRealContentOutsideReality
     {Item : Type w} (real belongsToReality : Item → Prop)
@@ -30,7 +30,7 @@ theorem noRealContentOutsideReality
   obtain ⟨item, realItem, outside⟩ := exterior
   exact outside ((realityRole item).mpr realItem)
 
-/-- Lines 1, 3 and 4 (§§1.1–1.2, §2.1.4). Real possibility is
+/-- Lines 2 and 4, toward line 6 (§§1.1–1.2, §2.1.4). Real possibility is
 defined by the complete range being assessed. Each real evaluation
 assesses that same range. Local reachability is outside this predicate.
 The same-range premise represents the book's substantive application
@@ -44,8 +44,8 @@ theorem evaluationInvarianceFromOneRange
   intro evaluation content
   rw [oneRange evaluation]
 
-/-- Lines 5–7. A fixed content keeps either verdict across real evaluations,
-given the equivalence in line 3. Modal bivalence (line 2) is unnecessary
+/-- Lines 6–7. A fixed content keeps either verdict across real evaluations,
+given the equivalence behind line 6. Modal bivalence (line 3) is unnecessary
 for these two implications. -/
 theorem modalStatusInvariant
     (capacity : Content → Prop)
@@ -65,7 +65,7 @@ theorem modalStatusInvariant
     have permitted := (evaluationInvariance evaluation content).mp possibleAtEvaluation
     exact impossibleAtReference ((evaluationInvariance reference content).mpr permitted)
 
-/-- Lines 8–9. An actual change supplies the initial possibility judgment. -/
+/-- Lines 8–10. An actual change supplies the initial possibility judgment. -/
 theorem changeNecessarilyPossible
     (capacity : Content → Prop)
     (possibleAt : Evaluation → Content → Prop)
@@ -79,8 +79,8 @@ theorem changeNecessarilyPossible
   (modalStatusInvariant capacity possibleAt evaluationInvariance actualEvaluation change).1
     (actualityImpliesPossibility witness)
 
-/-- Line 11. Apply the constitutive requirement (line 10) pointwise to the
-necessary possibility of change (line 9). -/
+/-- Line 12. Apply the constitutive requirement (line 11) pointwise to the
+necessary possibility of change (line 10). -/
 theorem threeConditionsNecessary
     (capacity : Content → Prop)
     (possibleAt : Evaluation → Content → Prop)
@@ -126,7 +126,7 @@ structure ReflectiveRoute (Evaluation : Type u) (actualChange canChange : Prop)
   crossIntervalPersistence :
     ∀ evaluation, persistentBearing evaluation → substantiality evaluation
 
-/-- Line 10. Under every evaluation, really possible change requires
+/-- Line 11. Under every evaluation, really possible change requires
 all three conditions. The spatial limb passes through Attention Crosses a
 Real Separation before applying *Space is relational distinctness*. -/
 theorem changeRequiresThreeConditionsFromReflection
@@ -148,7 +148,7 @@ theorem changeRequiresThreeConditionsFromReflection
     route.relationalDistinctness evaluation separation,
     route.crossIntervalPersistence evaluation bearing⟩
 
-/-- Line 11 with line 10 supplied by the reflective route. -/
+/-- Line 12 with line 11 supplied by the reflective route. -/
 theorem threeConditionsNecessaryFromReflection
     (capacity : Content → Prop)
     (possibleAt : Evaluation → Content → Prop)
@@ -211,7 +211,7 @@ theorem movementRequiresThreeConditions
     route.crossIntervalPersistence evaluation bearing⟩
 
 /-- *Time, space, and substance are necessary*, from movement (§2.4.6).
-The same modal lift as line 11, applied to movement. -/
+The same modal lift as line 12, applied to movement. -/
 theorem threeConditionsNecessaryFromMovement
     (capacity : Content → Prop)
     (possibleAt : Evaluation → Content → Prop)
@@ -276,7 +276,7 @@ example :
 #print axioms evaluationInvarianceFromOneRange
 
 /-- *Possible change and the three conditions are one fact* (§2.6.6):
-□(◇C ↔ T ∧ S ∧ Φ). Line 10 gives one direction at every evaluation, and
+□(◇C ↔ T ∧ S ∧ Φ). Line 11 gives one direction at every evaluation, and
 *Time, space, and substance make change possible* (§2.4.9) gives the other.
 The proof uses both directions at each evaluation, not the necessity of either
 side, so it doesn't rest on necessary co-extension, which §2.6.6 calls
@@ -295,8 +295,8 @@ theorem modalIdentity
       ThreeConditions temporality spatiality substantiality evaluation) :=
   fun evaluation => ⟨constitutiveRequirement evaluation, structureSufficesForChange evaluation⟩
 
--- Line 10 alone doesn't give the identity. Here change is never possible, so
--- line 10 holds vacuously, while all three conditions hold: the biconditional
+-- Line 11 alone doesn't give the identity. Here change is never possible, so
+-- line 11 holds vacuously, while all three conditions hold: the biconditional
 -- fails, and the sufficiency premise is what closes it.
 example :
     let possibleAt : Unit → Unit → Prop := fun _ _ => False

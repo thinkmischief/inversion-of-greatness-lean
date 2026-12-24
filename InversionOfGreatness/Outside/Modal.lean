@@ -159,15 +159,16 @@ theorem someChangeNecessaryFromFrozenWorld {sees : World → World → Prop}
 
 /-- Necessarily, something changes (§2.9.1) straight from the necessary
 possibility of change (§2.3): without change there is no capacity for
-change. Where no change ever occurs, the moments collapse into one and
-the conditions are absent (§2.4.10); Reality's capacity for change
-consists in the standing structure that permits it (*Capacity
-Constitution*, §2.4); so a history with no change has no capacity for
-change. The scope is a whole history: a local lull keeps its capacity,
+change. The box argues that by cases. If something concrete is there, it
+has a when, and a second moment takes a difference (§§2.8.2, 1.4.1,
+2.4.9). If nothing concrete is, nothing is there to have the capacity,
+since capacity is structure and structure isn't apart from what it
+structures (§§2.4, 2.6.1). Lean takes that step as `noChangeNoCapacity`.
+The scope is a whole history: a local lull keeps its capacity,
 since change goes on elsewhere and the structure stands. Step 2 rests on
 *Capacity is the structure that allows a change* applied at each evaluation: the capacity assessed
-there consists in the structure there, which is the content of line 10.
-The route is therefore line 11 unfolded (lines 9 and 10 with the frozen-
+there consists in the structure there, which is the content of line 11.
+The route is therefore line 12 unfolded (lines 10 and 11 with the frozen-
 world step), not a shorter or independent route (GPT-6 review, 2026-11-27). -/
 theorem someChangeNecessaryFromCapacity {sees : World → World → Prop}
     {capacityForChange someChange : World → Prop} {w : World}

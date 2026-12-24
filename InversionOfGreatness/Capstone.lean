@@ -4,7 +4,7 @@ import InversionOfGreatness.Outside.NoBeyond
 /-!
 # The capstone
 
-This theorem combines Pipeline line 9 (Appendix B) with selected outside results
+This theorem combines Pipeline line 16 (Appendix B) with selected outside results
 from §§10.4 and 11.10. Both halves use the same `identity` premises for
 Reality, Nature and real content.
 
@@ -35,7 +35,7 @@ theorem theInversionOfGreatness
     {nature reality : Whole} {jointComplex : Field}
     -- The identity premises, shared by both halves.
     (identity : RealityNaturePremises Whole Field Item nature reality jointComplex)
-    -- The inside half: one range, then either route to line 11: the
+    -- The inside half: one range, then either route to line 12: the
     -- reflective witness with its route, or actual displacement with
     -- *From Movement* (§2.4.6), which needs no Attention Crosses a Real Separation.
     (realityRange : Range) (rangeAssessed : Evaluation → Range)

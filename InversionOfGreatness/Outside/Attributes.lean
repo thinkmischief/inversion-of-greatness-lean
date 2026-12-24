@@ -48,24 +48,23 @@ theorem closedOfNoWay {candidate : Item} (noWay : ¬ ∃ way, modality.wayOf can
     Closed coverage modality conditions candidate :=
   Or.inr (Or.inr ((possibleCandidatesLieWithinNature coverage modality candidate).2 noWay))
 
-/-- *Unboundedness requires a dimension* (§11.2.3). Read negatively, as
-unreceived *esse*, infinity has determinate contrastive content, which
-reinstates differentiation, or has no content. Read positively, as an
-intrinsic mode, it is seated in an ordering of degree, which concedes
-structure. -/
+/-- *Unboundedness requires a dimension* (§11.2.3). Unboundedness runs
+along a dimension. Read negatively, as unreceived *esse*, infinity says
+that God's being isn't received from anything. That names no dimension,
+so nothing in it is unbounded. Read positively, as an intrinsic mode, it
+is seated in an ordering of degree, which concedes structure. -/
 theorem unboundednessRequiresADimension {infinity : Item}
-    (negative positive contrastive : Prop)
+    (negative positive unbounded namesDimension : Prop)
     (twoReadings : negative ∨ positive)
-    (negativeIsContrastOrEmpty :
-      negative → contrastive ∨ ¬ ∃ way, modality.wayOf infinity way)
-    (contrastReinstatesDifferentiation : contrastive → coverage.real infinity)
+    (unboundedNeedsDimension : unbounded → namesDimension)
+    (negativeNamesNoDimension : negative → ¬ namesDimension)
     (degreeConcedesStructure : positive → coverage.real infinity) :
-    Closed coverage modality conditions infinity := by
+    ¬ unbounded ∨ Closed coverage modality conditions infinity := by
   rcases twoReadings with isNegative | isPositive
-  · rcases negativeIsContrastOrEmpty isNegative with contrast | empty
-    · exact closedOfReal coverage modality conditions (contrastReinstatesDifferentiation contrast)
-    · exact closedOfNoWay coverage modality conditions empty
-  · exact closedOfReal coverage modality conditions (degreeConcedesStructure isPositive)
+  · exact Or.inl fun isUnbounded =>
+      negativeNamesNoDimension isNegative (unboundedNeedsDimension isUnbounded)
+  · exact Or.inr
+      (closedOfReal coverage modality conditions (degreeConcedesStructure isPositive))
 
 /-- *The Discriminating-Content Burden* (§11.2.1), for a proposal that
 retains the identities and distinct inferential profiles while supplying
@@ -118,22 +117,24 @@ theorem creationTrilemma {selection : Item}
 
 /-- *The Creator-Relation Trilemma* (§11.7.2). An external creation makes
 creatorhood a real outward relation; a creation within God is a
-differentiation in divine reality; a relation real only on the creature's
-side either answers with determinate content or withdraws it. -/
+differentiation in divine reality; on a relation real only on the creature's
+side, either God keeps the creature in being, which is concrete work, or
+nothing on God's side creates. The conclusion keeps that last exit, as the
+box does. -/
 theorem creatorRelationTrilemma {relation : Item}
-    (external withinGod creatureSideOnly : Prop)
+    (external withinGod creatureSideOnly createsOnGodsSide : Prop)
     (threeHorns : external ∨ withinGod ∨ creatureSideOnly)
     (outwardRelationIsReal : external → coverage.real relation)
     (inwardDifferentiationIsReal : withinGod → coverage.real relation)
-    (creatureSideAnswersOrIsEmpty :
-      creatureSideOnly → coverage.real relation ∨ ¬ ∃ way, modality.wayOf relation way) :
-    Closed coverage modality conditions relation := by
+    (sustainsOrDoesNoWork :
+      creatureSideOnly → conditions.concreteWork relation ∨ ¬ createsOnGodsSide) :
+    Closed coverage modality conditions relation ∨ ¬ createsOnGodsSide := by
   rcases threeHorns with isExternal | isWithin | isCreatureSide
-  · exact closedOfReal coverage modality conditions (outwardRelationIsReal isExternal)
-  · exact closedOfReal coverage modality conditions (inwardDifferentiationIsReal isWithin)
-  · rcases creatureSideAnswersOrIsEmpty isCreatureSide with isReal | empty
-    · exact closedOfReal coverage modality conditions isReal
-    · exact closedOfNoWay coverage modality conditions empty
+  · exact Or.inl (closedOfReal coverage modality conditions (outwardRelationIsReal isExternal))
+  · exact Or.inl (closedOfReal coverage modality conditions (inwardDifferentiationIsReal isWithin))
+  · rcases sustainsOrDoesNoWork isCreatureSide with works | nothingCreates
+    · exact Or.inl (closedOfWork coverage modality conditions works)
+    · exact Or.inr nothingCreates
 
 /-- *Omniscience is reflexive* (§11.4.2). If God knows every truth, the
 truth that God knows every truth is among them, so God knows it; knowing

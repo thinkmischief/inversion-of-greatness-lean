@@ -10,8 +10,8 @@ item-level conditions from `Outside/NoBeyond`, and adds only its own
 per-branch premises.
 
 Left in the manuscript (see `OUTSIDE-MAP.md`): *Dispositionalism rests necessary possibility on an absence, not a power* and
-*Existing necessarily isn’t being instantiated everywhere* end in a choice of commitments; *Concrete
-Relata, Non-Concrete Seam* is diagnostic; *Resumption requires a bearer*
+*Existing necessarily isn’t being instantiated everywhere* end in a choice of commitments; *Lewis’s
+worlds are concrete, but what relates them is not* is diagnostic; *Resumption requires a bearer*
 is one premise and its consequence; *Abstraction lands on its base*
 would restate its premises as its conclusion.
 -/
@@ -47,7 +47,7 @@ theorem noExitForThePowersBase {base : Item} (equivalent works withoutWork : Pro
     · exact closedOfReal coverage modality conditions isReal
     · exact closedOfNoWay coverage modality conditions empty
 
-/-- *The form runs downstream* (§8.1.5). A Form's determinacy is fixed
+/-- *A Form takes its content from what it was meant to explain* (§8.1.5). A Form's determinacy is fixed
 on the concrete side, which leaves it downstream of what it explains,
 or on the abstract side, which is already structured; a mixed account
 takes both. Explaining an instance needs a real instantiation relation,

@@ -27,7 +27,7 @@ Root of the project. Building this file checks every module.
 * `Outside`: Chapters 7–12, Nature closed against anything outside it.
   `Modal` and `NoBeyond` cover the 15 spine results; `Attributes`,
   `ClassicalGrounds` and `Rivals` hold the Tier B instances for Chapters 7–11 (see `OUTSIDE-MAP.md`).
-* `Capstone`: combines Pipeline line 9 (Appendix B) with selected outside results
+* `Capstone`: combines Pipeline line 16 (Appendix B) with selected outside results
   using shared Reality–Nature identity and coverage premises.
 
 The philosophical premises enter as named hypotheses. `PREMISES.md`

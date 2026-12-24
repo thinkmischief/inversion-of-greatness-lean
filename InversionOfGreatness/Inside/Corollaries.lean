@@ -3,8 +3,8 @@ import InversionOfGreatness.Basic
 /-!
 # Small results of Chapters 2 and 3
 
-Short consequences the book draws from its main lines: possibility is never empty
-(§2.1), each condition is necessary on its own (§2.5), sufficiency binds necessarily
+Short consequences the book draws from its main lines: possibility and impossibility
+are never empty (§2.1), each condition is necessary on its own (§2.5), sufficiency binds necessarily
 and a realized sufficient condition guarantees its result (§2.9.4), and the
 twenty-seven ground-candidate profiles fall into exactly one horn each (§3.6).
 Possibility is read over the one range (`PossiblyHolds`, §2.1.4).
@@ -21,6 +21,12 @@ variable {Evaluation : Type u}
 theorem possibilityNeverEmpty (actualEvaluation : Evaluation) :
     Necessary (fun _ : Evaluation => PossiblyHolds (fun _ : Evaluation => True)) :=
   fun _ => ⟨actualEvaluation, trivial⟩
+
+/-- *Possibility and impossibility are never empty* (§2.1), the negative direction:
+□¬◇⊥. A contradiction holds at no evaluation, so it is possible from none. -/
+theorem impossibilityNeverEmpty :
+    Necessary (fun _ : Evaluation => ¬ PossiblyHolds (fun _ : Evaluation => False)) :=
+  fun _ ⟨_, contradiction⟩ => contradiction
 
 /-- *Each condition is necessary* (§2.5): □(T ∧ S ∧ Φ) gives □T, □S and □Φ, since
 necessity distributes over conjunction. -/
@@ -105,6 +111,7 @@ theorem groundCandidatePartition : ∀ profile : Profile,
   cases forTime <;> cases forSpace <;> cases forSubstance <;> decide
 
 #print axioms possibilityNeverEmpty
+#print axioms impossibilityNeverEmpty
 #print axioms necessityOfEachCondition
 #print axioms sufficientConditionsBindNecessarily
 #print axioms realizedSufficientConditionGuaranteesResult

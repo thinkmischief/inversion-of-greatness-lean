@@ -2,7 +2,7 @@
 
 Which results in Chapters 7–12 have a deductive skeleton checked in Lean, what each rests on, and what stays in the manuscript.
 
-`Outside/Modal` and `Outside/NoBeyond` check the 15 spine results at the scope listed below, and `Capstone` combines Pipeline line 9 (Appendix B) with selected outside results using one Reality–Nature identity and coverage package. The fork itself covers *No unconditioned ground*, the *Grounding-Contact Trilemma* and *No Way Possible*. *Isolation is not separation*, *Recombination can’t supply its own limits* and *No concrete emergence from non-time* are included in `Outside/NoBeyond`; the first and third carry a countermodel for the premise each adds. Tier B is organized by chapter in `Outside/Attributes` (Chapter 11), `Outside/ClassicalGrounds` (Chapter 10) and `Outside/Rivals` (Chapters 7–9). Results left in the manuscript are listed per batch below, with the reason.
+`Outside/Modal` and `Outside/NoBeyond` check the 15 spine results at the scope listed below, and `Capstone` combines Pipeline line 16 (Appendix B) with selected outside results using one Reality–Nature identity and coverage package. The fork itself covers the *Grounding-Contact Trilemma* and, in part, *No unconditioned ground*: a real ground lies within Nature, and sorting it stays in the manuscript. *No Way Possible* has its own theorem, `noWayPossible`. *Isolation is not separation*, *Recombination can’t supply its own limits* and *No concrete emergence from non-time* are included in `Outside/NoBeyond`; the first and third carry a countermodel for the premise each adds. Tier B is organized by chapter in `Outside/Attributes` (Chapter 11), `Outside/ClassicalGrounds` (Chapter 10) and `Outside/Rivals` (Chapters 7–9). Results left in the manuscript are listed per batch below, with the reason.
 
 ## The finding
 
@@ -22,7 +22,7 @@ Module `Outside/NoBeyond`: one generic theorem, then these as instances.
 
 | Result | Section | Branches used | Inside results it rests on |
 | --- | --- | --- | --- |
-| *Concrete work incurs the conditions* | §2.4 | 1, 2, 3 | The manuscript draws on Pipeline line 4 and separate criteria for the roles at concrete operations (§2.4.7). Lean supplies the change-token statement as an item-level premise. |
+| *Concrete work incurs the conditions* | §2.4 | 1, 2, 3 | The manuscript draws on Pipeline line 11 and separate criteria for the roles at concrete operations (§2.4.7). Lean supplies the change-token statement as an item-level premise. |
 | *No unconditioned ground* | §2.9 | 2 | No independent abstract realm, Concreteness Fork, Univocity of Existence |
 | *No unconditioned essence* (coverage clauses) | §7.2.1 | 2, 3 | Lean locates real items in Nature under the supplied fork. The bearer and explanatory-priority claims remain in the manuscript. |
 | *Isolation is not separation* | §7.2.3 | 2 | *What tells things apart is structure*, *Reality is Nature* |
@@ -33,10 +33,10 @@ Module `Outside/NoBeyond`: one generic theorem, then these as instances.
 | *A god who acts within Nature depends on it* | §11.1 | 1 | *To exist is to occupy time, space, and substance*, *Nature is time, space, and substance* |
 | *No divine addition* | §11.10 | 1, 2, 3 | Actuality, *Whatever is necessary is also possible*, *Possible means there is a way*, *Reality is Nature*, *No unconditioned essence*, *What tells things apart is structure* |
 | *No supernature* | §11.10 | 1, 2, 3 | *No divine addition*, *No outside selector*, *Nothing never was and never could be* |
-| *No Way Possible* | §11.10 | 3 | *Possible means there is a way* |
+| *No Way Possible* | §11.10 | 3 | *Possible means there is a way*; `noWayPossible` runs from what every way presupposes to ¬◇G |
 | *The contentless God has no referent* (concrete-work case) | §11.10 | 1, 3 | Lean assumes modeled agency is concrete work and rules out a withdrawn agent among the supplied ways. |
 | *The Modal Ontological Reductio* (concrete-work case) | §10.1.1 | 1, 3 | Lean assumes the modeled personal powers are concrete work. Each definition inherits the same withdrawal predicate. |
-| *No Creator of Nature* (scoped cases) | §11.10 | 1, 2 | Lean takes withdrawal at the onset as a premise and uses asymmetric strict ground for the sustaining cases. The separate question of passing from an absent source to an onset remains in the manuscript. |
+| *No Creator of Nature* (scoped cases) | §11.10 | 1, 2 | Lean takes withdrawal at the onset as a premise and uses asymmetric strict ground for the sustaining cases. `noCreatorOfNatureFromAbsentSource` starts from the book’s own claim, a beginning from an absent source. |
 
 ## Tier A: modal logic (a second module, with real countermodels)
 
@@ -62,7 +62,7 @@ These follow the same fork. Each adds only its own per-branch premises: why each
 
 ## Tier B, Chapter 11: what went in and what stayed out (2026-11-21)
 
-In `Outside/Attributes`: *Unboundedness requires a dimension*, *The Discriminating-Content Burden*, *The Predicate-Content Dilemma*, *The Creation Trilemma*, *The Creator-Relation Trilemma*, *Omniscience is reflexive* and *The Present Trilemma*. Each branch lands on the fork, or (Creation) on the box's own named exit, modal collapse; Omniscience is a short chain, and Presence lands its middle branch on spatiality.
+In `Outside/Attributes`: *Unboundedness requires a dimension*, *The Discriminating-Content Burden*, *The Predicate-Content Dilemma*, *The Creation Trilemma*, *The Creator-Relation Trilemma*, *Omniscience is reflexive* and *The Present Trilemma*. Each branch lands on the fork, or on an exit its box names: modal collapse (Creation), or a meaning with nothing unbounded in it (Infinity read negatively); Omniscience is a short chain, and Presence lands its middle branch on spatiality.
 
 Left in the manuscript: *Timeless or Everlasting*, *Maximizing leaves no bearer*, *The Eternal-Truths Dilemma*, *The Decree Trilemma* and *The Immanence Dilemma*. Each shows that no branch keeps the doctrine's full set of commitments (coherence and scope, decree and freedom, transcendence and mutuality). In Lean that is only "each branch drops one commitment, so not all hold": the premises carry the whole result and the proof checks nothing beyond the case split.
 
@@ -70,7 +70,7 @@ Left in the manuscript: *Timeless or Everlasting*, *Maximizing leaves no bearer*
 
 In `Outside/ClassicalGrounds`: *No Third Option Between Contrastive and Empty*, *Subsistence is Nature's too*, *The Creation Fork*, *The Three Grounds Trilemma* and *No corner is empty of structure*. None needs any axiom.
 
-Covered elsewhere: *A beginning needs what it would begin* is the first conclusion of `noCreatorOfNature`. *Three concessions for active power* and *One unchanging act discriminates nothing* are the input to the pure-act branch of *Subsistence is Nature's too* (`threeConcessions`); on their own they split commitments and conclude nothing Lean could check.
+Covered elsewhere: *A beginning needs what it would begin* is `noBeginningFromAbsentSource`, and the first conclusion of `noCreatorOfNature`. *Three concessions for active power* and *One unchanging act discriminates nothing* are the input to the pure-act branch of *Subsistence is Nature's too* (`threeConcessions`); on their own they split commitments and conclude nothing Lean could check.
 
 Left in the manuscript: *The Sustenance Fork* (necessary sustaining gives up this order's contingency; contingent sustaining hands the question to the three concessions) and *The Divine Causation Trilemma*, which classifies God's causal share and states that it establishes no divine role.
 

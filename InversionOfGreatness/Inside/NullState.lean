@@ -1,7 +1,10 @@
+import InversionOfGreatness.Basic
+
 /-!
 # The absolute-absence reductio (§3.2.6)
 
-Independent of Appendix B. Distinguishes absolute absence from the
+Independent of Appendix B, apart from the first two theorems after
+`JointAbsence`, which carry §2.7.2 from Pipeline line 12. Distinguishes absolute absence from the
 joint absence of the three conditions. The extension to joint absence
 takes the no-free-standing-residue thesis (§2.7.4) as an explicit input.
 -/
@@ -74,6 +77,24 @@ their conjunction, which requires only a failure of at least one. -/
 def JointAbsence
     (temporality spatiality substantiality : Candidate → Prop) (candidate : Candidate) : Prop :=
   ¬ temporality candidate ∧ ¬ spatiality candidate ∧ ¬ substantiality candidate
+
+/-- *Nothing never was and never could be* (§2.7.2), the modal half:
+¬◇∅, where ∅ is no time, no space, and no substance. It follows from
+□(T ∧ S ∧ Φ), Pipeline line 12, and takes no residue premise. -/
+theorem jointAbsenceImpossibleFromNecessity {Evaluation : Type u}
+    (temporality spatiality substantiality : Evaluation → Prop)
+    (threeNecessary : Necessary (ThreeConditions temporality spatiality substantiality)) :
+    ¬ PossiblyHolds (JointAbsence temporality spatiality substantiality) :=
+  fun ⟨evaluation, noTime, _, _⟩ => noTime (threeNecessary evaluation).1
+
+/-- *Nothing never was and never could be* (§2.7.2), the past half:
+¬Past(∅). A past moment has temporality, so none lacks all three. -/
+theorem absenceNeverPast {Moment : Type u}
+    (isPast temporality spatiality substantiality : Moment → Prop)
+    (pastTakesTime : ∀ moment, isPast moment → temporality moment) :
+    ¬ ∃ moment, isPast moment ∧
+      JointAbsence temporality spatiality substantiality moment :=
+  fun ⟨moment, past, noTime, _, _⟩ => noTime (pastTakesTime moment past)
 
 /-- The independent extension of §3.2.6 to joint absence takes the
 no-free-standing-residue thesis from §2.7.4 as an explicit input. -/
@@ -351,6 +372,8 @@ example :
 
 #print axioms absoluteAbsenceImpossible
 #print axioms abstractFactHasBasisInSameCandidate
+#print axioms jointAbsenceImpossibleFromNecessity
+#print axioms absenceNeverPast
 #print axioms jointAbsenceImpossibleWithNoResidue
 #print axioms noFreeStandingResidueFromExistence
 #print axioms jointAbsenceImpossibleFromExistence
